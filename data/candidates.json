@@ -1,1 +1,67 @@
-[]
+[
+ {
+  "title": "Party of One? An Exploratory Investigation of Solitary Drinking Gamers",
+  "authors": [
+   "Randazza, M. P.",
+   "Ramarushton, B.",
+   "Zamboanga, B. L.",
+   "Hedger, K. V.",
+   "Berry, K. A.",
+   "Looby, A. R.",
+   "Hurlocker, M. C.",
+   "Newins, A. R.",
+   "Ham, L. S.",
+   "Schwartz, S. J.",
+   "Regan, P. C.",
+   "Michikyan, M."
+  ],
+  "authors_short": [
+   "Randazza MP",
+   "Ramarushton B",
+   "Zamboanga BL",
+   "Hedger KV",
+   "Berry KA",
+   "Looby AR",
+   "Hurlocker MC",
+   "Newins AR",
+   "Ham LS",
+   "Schwartz SJ",
+   "Regan PC",
+   "Michikyan M"
+  ],
+  "year": 2026,
+  "date": "2026-11-24",
+  "status": "published",
+  "kind": "article",
+  "journal": "Journal of Child & Adolescent Substance Use",
+  "volume": null,
+  "issue": null,
+  "pages": "1-13",
+  "doi": "10.1080/29973368.2026.2763501",
+  "pmid": null,
+  "pmcid": null,
+  "openalex_id": "https://openalex.org/W7239425954",
+  "abstract": "Both solitary drinking and playing drinking games are high-risk drinking practices associated with higher rates of alcohol consumption and alcohol-related consequences among emerging adults. While it stands to reason that those who play drinking games alone combine these two high-risk practices, not much is known about solitary drinking gamers, how they consume alcohol, and the alcohol-related consequences they experience. We examined a sample of university students who reported playing drinking games socially (n = 504; Mage = 20.74/SD = 2.60; female = 71.20%; White = 44.50%) and who reported playing drinking games alone (N = 70; Mage = 21.44 years/SD = 2.74, range = 18–25 years; female = 64.30%; White = 47.10%). Over half reported engaging in a solitary drinking game at least once a month, and most played consumption games, media-based games, and team games. Solitary drinking gamers endorsed significantly more alcohol-related consequences than social drinking gamers (9.76 vs. 6.17) despite non-significant differences in consumption or frequency of play. Multivariate analyses indicated that men consumed more drinks than women (6.56 vs. 3.91) during a solitary drinking game, but no other demographic factors were associated with alcohol-related variables. Solitary drinking gamers tend to engage in extreme consumption types of drinking games and experience multiple alcohol-related consequences. These findings have implications for the identification and prevention of alcohol misuse in emerging adults.",
+  "cited_by_count": 0,
+  "oa_status": "closed",
+  "oa_url": null,
+  "landing_url": "https://doi.org/10.1080/29973368.2026.2763501",
+  "keywords": [
+   "solitary drinking",
+   "drinking games",
+   "alcohol-related consequences",
+   "emerging adults",
+   "university students",
+   "alcohol consumption",
+   "gender differences in drinking",
+   "alcoholism prevention",
+   "hazardous drinking"
+  ],
+  "links": [],
+  "source": "openalex",
+  "id": "randazza2026party",
+  "citation": "Randazza, M. P., Ramarushton, B., Zamboanga, B. L., Hedger, K. V., Berry, K. A., Looby, A. R. et al. (2026). Party of One? An Exploratory Investigation of Solitary Drinking Gamers. Journal of Child & Adolescent Substance Use.",
+  "date_added": "2026-12-04",
+  "candidate": true
+ }
+]

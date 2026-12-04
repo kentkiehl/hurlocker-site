@@ -1,0 +1,16 @@
+{
+ "note": "Counts differ because each service indexes a different set of journals, books and other documents. Google Scholar and Web of Science rows can be added by hand.",
+ "sources": [
+  {
+   "id": "openalex",
+   "name": "OpenAlex",
+   "url": "https://openalex.org/authors/A5043793631",
+   "publications": 65,
+   "citations": 1333,
+   "h_index": 21,
+   "i10_index": 29,
+   "retrieved": "2026-12-04",
+   "refresh": "monthly"
+  }
+ ]
+}

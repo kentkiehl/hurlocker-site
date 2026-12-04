@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biography &amp; CV | Margo Hurlocker</title>
+<meta name="description" content="Biography and curriculum vitae of Margo C. Hurlocker, PhD: education, positions, honors, service, teaching and clinical training, and the story of her research.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..600,0..100&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta property="og:site_name" content="Margo Hurlocker">
+<meta property="og:title" content="Biography &amp; CV | Margo Hurlocker">
+<meta property="og:description" content="Biography and curriculum vitae of Margo C. Hurlocker, PhD: education, positions, honors, service, teaching and clinical training, and the story of her research.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kentkiehl.github.io/hurlocker-site/about-margo.html">
+<meta property="og:image" content="https://kentkiehl.github.io/hurlocker-site/assets/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://kentkiehl.github.io/hurlocker-site/assets/og.jpg">
+<link rel="canonical" href="https://kentkiehl.github.io/hurlocker-site/about-margo.html">
+<link rel="icon" href="assets/favicon.svg?v=1" type="image/svg+xml"><link rel="alternate icon" href="assets/favicon-32.png?v=1" sizes="32x32"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=1">
+<link rel="stylesheet" href="assets/app.css?v=1">
+<style>
+  .bio-grid { display: grid; gap: 2.4rem; grid-template-columns: 1fr; align-items: start; }
+  @media (min-width: 940px) { .bio-grid { grid-template-columns: minmax(0, 1fr) 300px; } }
+  .side { position: sticky; top: 92px; display: grid; gap: 1rem; }
+  .pane { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 1rem 1.1rem; font-size: .9rem; }
+  .pane-h { font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; color: var(--accent-deep); font-weight: 600; margin-bottom: .5rem; }
+  .pane address { font-style: normal; line-height: 1.5; margin-bottom: .7rem; }
+  .portrait { aspect-ratio: 4 / 5; border-radius: var(--radius); background: linear-gradient(135deg, var(--accent-soft), var(--steel-soft)); display: grid; place-items: center; font-family: var(--serif); font-size: 3.4rem; color: var(--muted); overflow: hidden; }
+  .portrait img { width: 100%; height: 100%; object-fit: cover; }
+  .tl { border-collapse: collapse; width: 100%; font-size: .94rem; } .tl td { padding: .38rem 0; vertical-align: top; border-top: 1px solid var(--line); } .tl tr:first-child td { border-top: none; }
+  .tl td:first-child { width: 6.2rem; font-family: var(--mono); font-size: .8rem; color: var(--accent-deep); padding-top: .5rem; white-space: nowrap; }
+  .hist h3 { margin: 1.3rem 0 .25rem; } .prose { max-width: none; } .prose > p { max-width: 72ch; }
+  .mstats { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; } .mstats b { display: block; font-family: var(--serif); font-size: 1.5rem; font-weight: 400; } .mstats span { font-size: .72rem; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
+</style>
+</head>
+<body>
+<div id="site-header"></div>
+<main class="wrap">
+  <div class="page-head"><p class="eyebrow">Biography &amp; CV</p><h1>Margo C. Hurlocker, PhD</h1></div>
+  <div class="bio-grid">
+    <div class="prose">
+      <p>Margo C. Hurlocker, PhD, is an Associate Professor in the Department of Psychology at the University of New Mexico in Albuquerque, a licensed clinical psychologist, and director of the Behavioral Health, Implementation, and Prevention (BHIP) Lab. She studies substance use and the mental and physical health problems that occur with it, from risk factors through prevention and treatment to implementation.</p>
+      <div class="hist" id="history"></div>
+      <h2 id="education">Education</h2><table class="tl" id="t-education"></table>
+      <h2 id="positions">Positions</h2><table class="tl" id="t-positions"></table>
+      <h2 id="honors">Honors and awards</h2><table class="tl" id="t-honors"></table>
+      <h2 id="service">University and department service</h2><table class="tl" id="t-service"></table>
+      <h2 id="professional">Professional service and memberships</h2><table class="tl" id="t-professional"></table>
+      <p class="small" id="reviewer"></p>
+      <h2 id="teaching">Teaching</h2><table class="tl" id="t-teaching"></table>
+      <h2 id="clinical">Clinical training and supervision</h2><table class="tl" id="t-clinical"></table>
+      <p class="small muted" id="cvnote"></p>
+    </div>
+    <aside class="side">
+      <div class="portrait" id="portrait">MH</div>
+      <div class="pane"><div class="pane-h">By the numbers</div><div class="mstats" id="mstats"></div><div class="small muted" id="msrc" style="margin-top:.5rem"></div></div>
+      <div class="pane"><div class="pane-h">Contact</div><address id="addr1"></address><a class="btn primary" href="mailto:mhurlocker@unm.edu">mhurlocker@unm.edu</a></div>
+      <div class="pane"><div class="pane-h">More</div><a href="publications.html">Publications</a> · <a href="projects.html">Projects</a> · <a href="talks.html">Talks</a> · <a href="people.html">People</a> · <a href="https://bhiplab.org/" target="_blank" rel="noopener">BHIP Lab ↗</a></div>
+    </aside>
+  </div>
+</main>
+<div id="site-footer"></div>
+<script src="assets/config.js?v=1"></script>
+<script src="assets/app.js?v=1"></script>
+<script src="assets/layout.js?v=1"></script>
+<script>
+(async function () {
+  const esc = CL.esc, cv = await CL.getJSON("data/cv.json");
+  const rows = a => a.map(r => `<tr><td>${esc(r[0].replace(/-$/, "–present").replace(/-/g, "–"))}</td><td>${esc(r[1])}</td></tr>`).join("");
+  const byStart = a => a.slice().sort((x, y) => (y[0] || "0").localeCompare(x[0] || "0"));
+  document.getElementById("history").innerHTML = cv.history.map(h => `<h3>${esc(h.title)}</h3><p>${esc(h.text)}</p>`).join("");
+  document.getElementById("t-education").innerHTML = rows(cv.education.slice().reverse());
+  document.getElementById("t-positions").innerHTML = rows(cv.positions.slice().reverse());
+  document.getElementById("t-honors").innerHTML = rows(cv.honors.slice().reverse());
+  document.getElementById("t-service").innerHTML = rows(byStart(cv.service));
+  document.getElementById("t-professional").innerHTML = rows(cv.professional);
+  document.getElementById("reviewer").innerHTML = `<b>Ad hoc reviewer:</b> ${cv.reviewer.map(j => `<i>${esc(j)}</i>`).join(", ")}.`;
+  document.getElementById("t-teaching").innerHTML = rows(cv.teaching);
+  document.getElementById("t-clinical").innerHTML = rows(cv.clinical.slice().reverse());
+  document.getElementById("cvnote").textContent = `From the curriculum vitae of ${cv.updated}; current title from the Department of Psychology. ${cv.names_note} ${cv.presentations_summary}`;
+  const m = cv.metrics;
+  document.getElementById("mstats").innerHTML = [[m.publications, "Publications"], [m.citations, "Citations"], [m.h_index, "h-index"], [m.i10_index, "i10-index"]].map(x => `<div><b>${esc(x[0])}</b><span>${x[1]}</span></div>`).join("");
+  document.getElementById("msrc").textContent = `${m.source}, ${m.as_of}`;
+  document.getElementById("addr1").innerHTML = cv.contact.lines.map(esc).join("<br>");
+  const im = new Image(); im.onload = () => { const p = document.getElementById("portrait"); p.textContent = ""; p.appendChild(im); }; im.alt = "Margo C. Hurlocker"; im.src = "assets/img/margo-hurlocker.jpg";
+})().catch(e => console.error(e));
+</script>
+</body>
+</html>

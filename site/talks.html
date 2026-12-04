@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Talks | Margo Hurlocker</title>
+<meta name="description" content="Invited presentations, symposium papers and conference posters by Margo Hurlocker and her students, 2009 to 2024.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..600,0..100&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta property="og:site_name" content="Margo Hurlocker">
+<meta property="og:title" content="Talks | Margo Hurlocker">
+<meta property="og:description" content="Invited presentations, symposium papers and conference posters by Margo Hurlocker and her students, 2009 to 2024.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kentkiehl.github.io/hurlocker-site/talks.html">
+<meta property="og:image" content="https://kentkiehl.github.io/hurlocker-site/assets/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://kentkiehl.github.io/hurlocker-site/assets/og.jpg">
+<link rel="canonical" href="https://kentkiehl.github.io/hurlocker-site/talks.html">
+<link rel="icon" href="assets/favicon.svg?v=1" type="image/svg+xml"><link rel="alternate icon" href="assets/favicon-32.png?v=1" sizes="32x32"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=1">
+<link rel="stylesheet" href="assets/app.css?v=1">
+<style>
+  .msec { margin: 2.2rem 0 .8rem; display: flex; align-items: baseline; gap: .8rem; border-bottom: 1px solid var(--line); padding-bottom: .4rem; }
+  .msec h2 { margin: 0; } .mlist { display: grid; gap: .6rem; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); }
+  .m { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: .9rem 1.05rem; display: grid; gap: .25rem; align-content: start; }
+  .m .y { font-family: var(--mono); font-size: .76rem; color: var(--accent-deep); font-weight: 600; }
+  .m h3 { font-size: 1.05rem; margin: 0; line-height: 1.25; } .m h3 a { color: var(--ink); } .m h3 a:hover { color: var(--steel-deep); }
+  .m p { margin: 0; font-size: .86rem; color: var(--ink-2); }
+  .sec-nav { display: flex; flex-wrap: wrap; gap: .4rem; margin: .4rem 0 0; }
+  .sec-nav a { font-size: .84rem; padding: .35em .8em; border-radius: 999px; border: 1px solid var(--line-2); background: var(--surface); color: var(--ink-2); font-weight: 500; }
+  .sec-nav a:hover { border-color: var(--accent-deep); color: var(--ink); }
+  .lect { columns: 2 340px; column-gap: 2.4rem; padding-left: 1.1rem; font-size: .93rem; } .lect li { break-inside: avoid; margin: 0 0 .6rem; }
+</style>
+</head>
+<body>
+<div id="site-header"></div>
+<main class="wrap">
+  <div class="page-head"><p class="eyebrow">Talks</p><h1>Invited talks, symposia and posters</h1>
+    <p><span id="psum"></span> To arrange a talk or a training, write to <a href="mailto:mhurlocker@unm.edu">mhurlocker@unm.edu</a>.</p></div>
+  <nav class="sec-nav" id="secnav" aria-label="Sections"></nav>
+  <div id="media"><div class="spinner">Loading…</div></div>
+  <p class="small muted" id="mnote" style="margin-top:1.4rem"></p>
+</main>
+<div id="site-footer"></div>
+<script src="assets/config.js?v=1"></script>
+<script src="assets/app.js?v=1"></script>
+<script src="assets/layout.js?v=1"></script>
+<script>
+(async function () {
+  const esc = CL.esc, m = await CL.getJSON("data/media.json");
+  const secs = [...new Set(m.items.map(i => i.section))], sid = s => s.toLowerCase().replace(/[^a-z]+/g, "-");
+  document.getElementById("secnav").innerHTML = secs.map(s => `<a href="#${sid(s)}">${esc(s)}</a>`).join("");
+  document.getElementById("media").innerHTML = secs.map(s => { const it = m.items.filter(i => i.section === s);
+    return `<div class="msec" id="${sid(s)}"><h2>${esc(s)}</h2><span class="muted small">${it.length}</span></div><div class="mlist">${it.map(i => `<article class="m"><span class="y">${i.year || ""}</span><h3>${i.url ? `<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)} ↗</a>` : esc(i.title)}</h3><p>${esc(i.detail)}</p></article>`).join("")}</div>`; }).join("");
+  document.getElementById("mnote").textContent = m.note || "";
+  try { const cv = await CL.getJSON("data/cv.json"); document.getElementById("psum").textContent = cv.presentations_summary; } catch (e) { /* optional */ }
+  if (location.hash) { const el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
+})().catch(e => { document.getElementById("media").innerHTML = `<div class="empty">Could not load (${CL.esc(e.message)}).</div>`; });
+</script>
+</body>
+</html>

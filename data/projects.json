@@ -1,0 +1,146 @@
+{
+ "intro": [
+  "The lab's funded projects follow one idea: a service has to work for the client and has to be workable for the people who deliver it. Most of the studies below therefore measure both, testing an empirically supported practice while also asking what helps or hinders its adoption.",
+  "Project titles, sponsors and dates are from the CV of June 2024; award amounts are not listed here."
+ ],
+ "steps": [
+  [
+   "Risk",
+   "Identify the behavioral and psychosocial factors behind at-risk substance use."
+  ],
+  [
+   "Prevention",
+   "Develop and test strategies that reduce harm before problems grow."
+  ],
+  [
+   "Treatment",
+   "Evaluate treatments for substance use and the conditions that occur with it."
+  ],
+  [
+   "Practice",
+   "Study what it takes for clinics and systems to adopt what works."
+  ]
+ ],
+ "trials": [
+  {
+   "id": "mii",
+   "n": 1,
+   "title": "Motivational interviewing at intake for outpatient addiction treatment",
+   "status": "2021–2026",
+   "funding": "National Institute on Drug Abuse · Principal investigator: Margo Hurlocker",
+   "blocks": [
+    [
+     "Adapting intake procedures to improve treatment delivery",
+     [
+      "Many people who seek outpatient addiction treatment complete an intake and do not come back. This project tests a motivational interviewing intake (MII) session as a way to increase client engagement, using an effectiveness-implementation hybrid design: it estimates the benefit to clients and, in the same study, documents the feasibility of delivering the session and the contextual factors that affect its adoption by staff.",
+      "The project builds on earlier work showing that a stand-alone motivational interviewing intervention can be written as a manual and tested, and on studies of the therapist behaviors that elicit client change talk."
+     ]
+    ]
+   ],
+   "papers": [
+    {
+     "id": "hurlocker2023effectiveness",
+     "label": "Hurlocker et al., 2023: study protocol"
+    },
+    {
+     "id": "hurlocker2021pure",
+     "label": "Hurlocker, Moyers & Houck, 2021: can pure MI be manualized?"
+    },
+    {
+     "id": "villarosahurlocker2019examining",
+     "label": "Villarosa-Hurlocker et al., 2019: active ingredients of MI"
+    }
+   ]
+  },
+  {
+   "id": "hope",
+   "n": 2,
+   "title": "The HOPE trial: integrated treatment for chronic pain and opioid use disorder",
+   "status": "2021–2026",
+   "funding": "National Institute on Drug Abuse · Principal investigators: Matthew Pearson and Katie Witkiewitz · Role: co-investigator",
+   "blocks": [
+    [
+     "Healing Opioid misuse and Pain through Engagement",
+     [
+      "Chronic pain and opioid use disorder often occur together, yet they are usually treated separately. The HOPE trial tests an integrated behavioral treatment, combining Acceptance and Commitment Therapy with Mindfulness-Based Relapse Prevention, on pain interference and opioid misuse among clients with both conditions.",
+      "Dr. Hurlocker leads the development, implementation and evaluation of the trial at the New Mexico study sites. A related symposium paper asked whether clinics are ready and willing to treat pain and opioid use together."
+     ]
+    ]
+   ],
+   "papers": [
+    {
+     "id": "hurlocker2023study",
+     "label": "Hurlocker et al., 2023: study protocol"
+    }
+   ]
+  },
+  {
+   "id": "village",
+   "n": 3,
+   "title": "It takes a village: staff feedback on improving addiction treatment",
+   "status": "2021–2023",
+   "funding": "University of New Mexico Research Allocation Committee · Principal investigator: Margo Hurlocker",
+   "blocks": [
+    [
+     "Asking everyone who works in a program",
+     [
+      "This project solicited feedback from all personnel in addiction treatment programs, not only clinicians, on how the healthcare delivery system and the intake process could be improved. The results were presented in an invited talk at the Research Society on Alcohol satellite meeting on Mechanisms of Behavior Change in Clinical Practice in June 2024, and a manuscript was submitted that year."
+     ]
+    ]
+   ],
+   "papers": [
+    {
+     "id": "hurlocker2023effectiveness",
+     "label": "Related: the intake trial protocol"
+    }
+   ]
+  },
+  {
+   "id": "opbs",
+   "n": 4,
+   "title": "A measure of opioid protective behavioral strategies",
+   "status": "2019–2022",
+   "funding": "University of New Mexico Substance Use Disorder Grand Challenges Initiative · Principal investigator: Margo Hurlocker",
+   "blocks": [
+    [
+     "Carrying harm reduction over from alcohol to opioids",
+     [
+      "Protective behavioral strategies are well studied for alcohol and cannabis. This project developed and validated a measure of the strategies people can use before, during, after or instead of using opioids, so that their role in reducing opioid-related harm can be tested. The measure was published in 2024 as the Opioid Protective Behavioral Strategies Scale."
+     ]
+    ]
+   ],
+   "papers": [
+    {
+     "id": "hurlocker2024opioid",
+     "label": "Hurlocker & Pearson, 2024: the OPBSS"
+    },
+    {
+     "id": "earnest2022quality",
+     "label": "Earnest, Hatch & Hurlocker, 2022: opioid use motives"
+    }
+   ]
+  },
+  {
+   "id": "naloxone",
+   "n": 5,
+   "title": "Evaluating New Mexico's naloxone co-prescribing law",
+   "status": "2019–2022",
+   "funding": "University of New Mexico Substance Use Disorder Grand Challenges Initiative · Principal investigator: Margo Hurlocker",
+   "blocks": [
+    [
+     "Facilitators and barriers to effective implementation",
+     [
+      "Naloxone reverses opioid overdose, and New Mexico law requires that it be co-prescribed with certain opioid prescriptions. This project identified what helps and what hinders putting the law into effect. One part, presented to the Society for Prevention Research in 2022, was a qualitative analysis of how law enforcement officers perceive the facilitators of and barriers to providing naloxone to people at risk of overdose."
+     ]
+    ]
+   ],
+   "papers": [
+    {
+     "id": "hernandezvallant2024social",
+     "label": "Related: Hernandez-Vallant & Hurlocker, 2024"
+    }
+   ]
+  }
+ ],
+ "closing": "Other support: an NIAAA Loan Repayment Program award for clinical researchers, “Brief Interventions for Alcohol Use and Other Mental Disorders” (2018 to 2022); a role in UNM FIRST, an NIH Common Fund program promoting inclusive excellence in neuroscience and data science (2022 to 2027; principal investigators J. Smith and I. Salinas); and sponsorship of a National Institute on Drug Abuse fellowship held by doctoral student Alexandra Hernandez-Vallant (2023 to 2024). Postdoctoral training was supported by the NIAAA institutional training grant “Alcohol Research Training: Methods and Mechanisms” (principal investigator Barbara McCrady)."
+}

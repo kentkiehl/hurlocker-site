@@ -1,0 +1,48 @@
+[
+ {
+  "id": "site-2026",
+  "title": "A new website",
+  "date": "2026-12-04",
+  "pinned": true,
+  "html": "<p>This site gathers Dr. Hurlocker's publications, projects, talks and CV in one place, with a searchable publication database. The lab's own site is at <a href=\"https://bhiplab.org/\" target=\"_blank\" rel=\"noopener\">bhiplab.org</a>.</p>",
+  "text": "A new site with a searchable publication database.",
+  "image": null,
+  "links": []
+ },
+ {
+  "id": "rsa-satellite-2024",
+  "title": "Invited talk at the RSA satellite meeting on Mechanisms of Behavior Change",
+  "date": "2024-06-22",
+  "html": "<p>Dr. Hurlocker gave an invited talk, “It takes a village: Feedback from all personnel in addiction treatment programs on how to improve the intake process,” at the 20th annual Research Society on Alcohol pre-conference satellite meeting on Mechanisms of Behavior Change in Clinical Practice in Minneapolis.</p>",
+  "text": "Invited talk at the RSA satellite meeting on Mechanisms of Behavior Change in Clinical Practice, Minneapolis.",
+  "image": null,
+  "links": []
+ },
+ {
+  "id": "cpa-2024",
+  "title": "Lab presentations at Collaborative Perspectives on Addiction, Denver",
+  "date": "2024-04",
+  "html": "<p>Christina Gillezeau presented “Opioid use and chronic pain: Are clinics ready and willing to treat both together?” in a symposium on community-based research trials, and the lab presented posters on the perceived effectiveness of cannabis protective behavioral strategies and on male and female differences in alcohol problems.</p>",
+  "text": "A symposium paper and two posters at the annual Collaborative Perspectives on Addiction conference in Denver.",
+  "image": null,
+  "links": []
+ },
+ {
+  "id": "opbss-2024",
+  "title": "The Opioid Protective Behavioral Strategies Scale is published",
+  "date": "2024",
+  "html": "<p>Hurlocker and Pearson's paper on the development and psychometric evaluation of the Opioid Protective Behavioral Strategies Scale (OPBSS) appeared in <i>Experimental and Clinical Psychopharmacology</i>.</p><p><a href=\"papers/hurlocker2024opioid.html\">About the paper →</a></p>",
+  "text": "Development and psychometric evaluation of the OPBSS, in Experimental and Clinical Psychopharmacology.",
+  "image": null,
+  "links": []
+ },
+ {
+  "id": "protocols-2023",
+  "title": "Protocols published for the HOPE trial and the intake trial",
+  "date": "2023",
+  "html": "<p>Two study protocols appeared in 2023: the HOPE trial of integrated treatment for co-occurring chronic pain and opioid use disorder (<i>Substance Use &amp; Addiction Journal</i>) and the hybrid effectiveness-implementation trial of a motivational interviewing intake session (<i>Addiction Science &amp; Clinical Practice</i>).</p><p><a href=\"projects.html\">About the projects →</a></p>",
+  "text": "Protocols for the HOPE trial and the motivational interviewing intake trial.",
+  "image": null,
+  "links": []
+ }
+]

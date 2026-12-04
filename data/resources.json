@@ -1,0 +1,56 @@
+{
+ "groups": [
+  {
+   "title": "Manuals and measures",
+   "intro": "Materials from the lab's own work.",
+   "items": [
+    {
+     "name": "Motivational Interviewing for Risky Social Drinking: treatment manual",
+     "sub": "Hurlocker & Moyers, 2018. Unpublished manual, Center on Alcohol, Substance use, And Addictions (PDF)",
+     "url": "https://casaa.unm.edu/download/MI-RSA%20treatment%20manual.pdf"
+    },
+    {
+     "name": "Opioid Protective Behavioral Strategies Scale (OPBSS)",
+     "sub": "Hurlocker & Pearson, 2024, Experimental and Clinical Psychopharmacology",
+     "url": "papers/hurlocker2024opioid.html"
+    },
+    {
+     "name": "Tools for assessing motivational interviewing quality",
+     "sub": "A systematic review of assessment tools across research contexts. Hurlocker, Madson & Schumacher, 2020",
+     "url": "papers/hurlocker2020motivational.html"
+    }
+   ]
+  },
+  {
+   "title": "Courses taught",
+   "intro": "",
+   "from_cv": "teaching"
+  },
+  {
+   "title": "Elsewhere",
+   "intro": "",
+   "items": [
+    {
+     "name": "BHIP Lab",
+     "sub": "The Behavioral Health, Implementation, and Prevention Lab's own website",
+     "url": "https://bhiplab.org/"
+    },
+    {
+     "name": "UNM Department of Psychology",
+     "sub": "Faculty profile",
+     "url": "https://psych.unm.edu/people/faculty/profile/margo-hurlocker.html"
+    },
+    {
+     "name": "Center on Alcohol, Substance use, And Addictions (CASAA)",
+     "sub": "Investigator profile",
+     "url": "https://casaa.unm.edu/people/investigators/mhurlocker.html"
+    },
+    {
+     "name": "ORCID",
+     "sub": "0000-0002-8726-6412",
+     "url": "https://orcid.org/0000-0002-8726-6412"
+    }
+   ]
+  }
+ ]
+}

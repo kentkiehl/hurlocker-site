@@ -1,0 +1,128 @@
+[
+ {
+  "id": "hope-trial",
+  "art": "poster",
+  "img": null,
+  "eyebrow": "Clinical trial · National Institute on Drug Abuse",
+  "title": "The HOPE trial: treating chronic pain and opioid use disorder together",
+  "art_tag": "CLINICAL TRIAL",
+  "art_title": "HOPE",
+  "art_sub": "Healing Opioid misuse and Pain through Engagement",
+  "art_by": "New Mexico study sites",
+  "art_meta": "Acceptance and Commitment Therapy + Mindfulness-Based Relapse Prevention",
+  "text": "An integrated behavioral treatment for people who live with both chronic pain and opioid use disorder. Dr. Hurlocker leads the trial's development, implementation and evaluation at the New Mexico sites.",
+  "links": [
+   [
+    "About the trial",
+    "projects.html#hope"
+   ],
+   [
+    "Study protocol",
+    "papers/hurlocker2023study.html"
+   ]
+  ]
+ },
+ {
+  "id": "intake",
+  "art": "magazine",
+  "img": null,
+  "eyebrow": "Hybrid trial · Principal investigator",
+  "title": "A motivational interviewing session at intake",
+  "art_kicker": "Addiction Science & Clinical Practice · 2023",
+  "art_title": "Motivational interviewing at intake",
+  "art_meta": "An effectiveness-implementation hybrid design",
+  "text": "Does a motivational interviewing session at intake keep clients engaged in outpatient addiction treatment, and what does it take for staff to adopt it? A NIDA-funded trial measures both.",
+  "links": [
+   [
+    "About the project",
+    "projects.html#mii"
+   ],
+   [
+    "Study protocol",
+    "papers/hurlocker2023effectiveness.html"
+   ]
+  ]
+ },
+ {
+  "id": "opbss",
+  "art": "magazine",
+  "img": null,
+  "eyebrow": "New measure · 2024",
+  "title": "The Opioid Protective Behavioral Strategies Scale",
+  "art_kicker": "Experimental and Clinical Psychopharmacology · 2024",
+  "art_title": "Before, during, after or instead",
+  "art_meta": "Hurlocker & Pearson · Development and psychometric evaluation",
+  "text": "A scale of the strategies people can use before, during, after or instead of using opioids to reduce harm, carrying a well-studied idea from alcohol research over to opioids.",
+  "links": [
+   [
+    "Read about the paper",
+    "papers/hurlocker2024opioid.html"
+   ],
+   [
+    "Harm reduction research",
+    "research.html#pbs"
+   ]
+  ]
+ },
+ {
+  "id": "marlatt",
+  "art": "award",
+  "img": null,
+  "eyebrow": "Award · 2018",
+  "title": "G. Alan Marlatt Early Career Professional Award",
+  "art_year": "2018",
+  "art_title": "G. Alan Marlatt Early Career Professional Award",
+  "art_meta": "American Psychological Association",
+  "text": "An early-career award named for G. Alan Marlatt, a pioneer of harm reduction and relapse prevention, received from the American Psychological Association in 2018.",
+  "links": [
+   [
+    "Biography and CV",
+    "about-margo.html#honors"
+   ]
+  ]
+ },
+ {
+  "id": "village",
+  "art": "poster",
+  "img": null,
+  "eyebrow": "Invited talk · June 22, 2024",
+  "title": "“It takes a village”: what treatment program staff say about intake",
+  "art_tag": "INVITED TALK",
+  "art_title": "It takes a village",
+  "art_sub": "Feedback from all personnel in addiction treatment programs on how to improve the intake process",
+  "art_by": "Margo C. Hurlocker, PhD",
+  "art_meta": "RSA satellite meeting on Mechanisms of Behavior Change · Minneapolis",
+  "text": "An invited talk at the 20th annual Research Society on Alcohol pre-conference satellite meeting on Mechanisms of Behavior Change in Clinical Practice.",
+  "links": [
+   [
+    "About the project",
+    "projects.html#village"
+   ],
+   [
+    "All talks",
+    "talks.html"
+   ]
+  ]
+ },
+ {
+  "id": "spr-cup",
+  "art": "award",
+  "img": null,
+  "eyebrow": "Award · 2020",
+  "title": "Sloboda and Bukoski Cup, Society for Prevention Research",
+  "art_year": "2020",
+  "art_title": "Sloboda and Bukoski Cup",
+  "art_meta": "Society for Prevention Research",
+  "text": "Awarded at the 28th annual meeting of the Society for Prevention Research for a team paper on etiological models of the comorbidity between depression and alcohol use.",
+  "links": [
+   [
+    "Biography and CV",
+    "about-margo.html#honors"
+   ],
+   [
+    "Talks",
+    "talks.html#symposium-papers"
+   ]
+  ]
+ }
+]

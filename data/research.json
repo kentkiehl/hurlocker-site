@@ -1,0 +1,254 @@
+{
+ "intro": "The lab studies substance use and the mental and physical health problems that come with it: who is at risk, which prevention strategies and treatments help, and how to get services that work into the clinics and communities that need them.",
+ "overview": {
+  "title": "Behavior change, from risk to prevention to practice",
+  "paragraphs": [
+   "Margo Hurlocker's program of research covers three related areas: the behavioral and psychosocial risk factors for at-risk substance use; the development and evaluation of prevention interventions and treatments; and the feasibility of, and strategies for, putting empirically supported services into practice.",
+   "The work uses cross-sectional and longitudinal designs, mixed methods and randomized clinical trials. It pays attention to the system as well as the individual: a treatment only helps if the people who deliver it can and will adopt it.",
+   "Each theme below links to the matching papers in the publications database."
+  ]
+ },
+ "themes": [
+  {
+   "id": "anxiety-drinking",
+   "title": "Social anxiety, mood and drinking",
+   "tags": "topic=anxiety",
+   "question": "Why do some anxious students drink in riskier ways, and what protects them?",
+   "paragraphs": [
+    "This line of work began with her dissertation on social anxiety and alcohol. A series of studies with college students examined how social anxiety and fear of negative evaluation relate to drinking and its consequences, and tested drinking motives, drinking context, peer influence and the perceived social benefits of drinking as the links between them.",
+    "Later papers extended the question to depression and psychological distress, to cannabis as well as alcohol, and to people in treatment, where changes in subclinical anxiety and in alcohol use were modeled together over the course of care."
+   ],
+   "papers": [
+    {
+     "id": "villarosa2014social2",
+     "cite": "Villarosa et al., 2014",
+     "title": "Social anxiety and drinking behaviors among college students: The mediating effects of drinking motives",
+     "journal": "Psychology of Addictive Behaviors",
+     "note": ""
+    },
+    {
+     "id": "villarosahurlocker2018thinking",
+     "cite": "Villarosa-Hurlocker et al., 2018",
+     "title": "Thinking while drinking: Fear of negative evaluation predicts drinking behaviors of students with social anxiety",
+     "journal": "Addictive Behaviors",
+     "note": ""
+    },
+    {
+     "id": "villarosahurlocker2019latent",
+     "cite": "Villarosa-Hurlocker & Madson, 2020",
+     "title": "A latent profile analysis of social anxiety and alcohol use among college students",
+     "journal": "Addictive Behaviors",
+     "note": ""
+    },
+    {
+     "id": "hurlocker2023trajectories",
+     "cite": "Hurlocker et al., 2023",
+     "title": "Trajectories of change in subclinical anxiety and alcohol use during treatment: A parallel process growth model",
+     "journal": "Drug and Alcohol Dependence",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "pbs",
+   "title": "Protective behavioral strategies and harm reduction",
+   "tags": "topic=pbs",
+   "question": "What do people do to keep their substance use from causing harm, and does it work?",
+   "paragraphs": [
+    "Protective behavioral strategies are the things a person can do before, during, after or instead of using a substance to reduce harm: setting a limit, alternating alcoholic drinks with water, arranging a safe ride. The lab has studied these strategies for alcohol and for cannabis, including who uses them, how they relate to drinking motives and mental health, and whether people's own sense of how well a strategy works matters.",
+    "The same idea has been carried over to opioids. The lab developed and evaluated the Opioid Protective Behavioral Strategies Scale and is testing whether these strategies reduce opioid-related harm."
+   ],
+   "papers": [
+    {
+     "id": "villarosa2014social",
+     "cite": "Villarosa et al., 2014",
+     "title": "Social anxiety and negative alcohol-related consequences among college drinkers: Do protective behavioral strategies mediate the association?",
+     "journal": "Psychology of Addictive Behaviors",
+     "note": ""
+    },
+    {
+     "id": "villarosahurlocker2022effects",
+     "cite": "Villarosa-Hurlocker et al., 2022",
+     "title": "The effects of protective behavioral strategies on hazardous drinking behavior following a pure motivational interviewing intervention",
+     "journal": "Journal of Substance Use",
+     "note": ""
+    },
+    {
+     "id": "carlon2023mindfulness",
+     "cite": "Carlon, Earnest & Hurlocker, 2023",
+     "title": "Is mindfulness associated with safer cannabis use? A latent profile analysis of dispositional mindfulness among college students who use cannabis",
+     "journal": "Mindfulness",
+     "note": ""
+    },
+    {
+     "id": "hurlocker2024opioid",
+     "cite": "Hurlocker & Pearson, 2024",
+     "title": "Opioid protective behavioral strategies scale (OPBSS): Development and psychometric evaluation",
+     "journal": "Experimental and Clinical Psychopharmacology",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "mi",
+   "title": "Motivational interviewing",
+   "tags": "topic=mi",
+   "question": "Can motivational interviewing stand on its own, what makes it work, and how do we know it is being done well?",
+   "paragraphs": [
+    "Motivational interviewing is usually studied in combination with other treatments. With Theresa Moyers and colleagues at UNM, Dr. Hurlocker wrote a manual for a stand-alone (“pure”) motivational interviewing intervention for risky social drinking and tested its feasibility and initial efficacy, and examined which therapist behaviors draw out client change talk.",
+    "Two systematic reviews address the practical side: how substance use treatment professionals are trained in motivational interviewing, and which tools are available to assess the quality of its delivery across research settings. A third reviews training in screening, brief intervention and referral to treatment across the health professions."
+   ],
+   "papers": [
+    {
+     "id": "hurlocker2021pure",
+     "cite": "Hurlocker, Moyers & Houck, 2021",
+     "title": "Can a pure motivational interviewing intervention be manualized and still efficacious? A test of feasibility and initial efficacy",
+     "journal": "Psychotherapy",
+     "note": ""
+    },
+    {
+     "id": "villarosahurlocker2019examining",
+     "cite": "Villarosa-Hurlocker et al., 2019",
+     "title": "Examining the influence of active ingredients of motivational interviewing on client change talk",
+     "journal": "Journal of Substance Abuse Treatment",
+     "note": ""
+    },
+    {
+     "id": "hurlocker2020motivational",
+     "cite": "Hurlocker, Madson & Schumacher, 2020",
+     "title": "Motivational interviewing quality assurance: A systematic review of assessment tools across research contexts",
+     "journal": "Clinical Psychology Review",
+     "note": ""
+    }
+   ],
+   "more": [
+    "projects.html#mii",
+    "The intake trial"
+   ]
+  },
+  {
+   "id": "opioids-pain",
+   "title": "Opioid use and chronic pain",
+   "tags": "topic=opioids_pain",
+   "question": "How can services reach people who live with both opioid use disorder and chronic pain?",
+   "paragraphs": [
+    "Opioid use disorder and chronic pain often occur together, and few programs treat both. Dr. Hurlocker is a co-investigator on the HOPE trial, leading its development, implementation and evaluation at the New Mexico study sites. The trial tests an integrated behavioral treatment that combines Acceptance and Commitment Therapy with Mindfulness-Based Relapse Prevention.",
+    "Related work covers prevention: opioid protective behavioral strategies, opioid knowledge, motives for opioid use and quality of life, the social and cognitive factors that affect outcomes of medications for opioid use disorder, and how New Mexico's naloxone co-prescribing law has worked in practice."
+   ],
+   "papers": [
+    {
+     "id": "hurlocker2023study",
+     "cite": "Hurlocker et al., 2023",
+     "title": "Study protocol for the healing opioid misuse and pain through engagement (HOPE) trial: Integrated treatment for individuals with co-occurring chronic pain and opioid use disorder",
+     "journal": "Substance Use & Addiction Journal",
+     "note": ""
+    },
+    {
+     "id": "hernandezvallant2024social",
+     "cite": "Hernandez-Vallant & Hurlocker, 2024",
+     "title": "Social and cognitive determinants of medications for opioid use disorder outcomes: A systematic review using a social determinants of health framework",
+     "journal": "Applied Neuropsychology: Adult",
+     "note": ""
+    },
+    {
+     "id": "earnest2022quality",
+     "cite": "Earnest, Hatch & Hurlocker, 2022",
+     "title": "Quality of life and opioid use motives: Direct and indirect associations with risky opioid use in a community sample of adults",
+     "journal": "Substance Use & Misuse",
+     "note": ""
+    }
+   ],
+   "more": [
+    "projects.html#hope",
+    "The HOPE trial"
+   ]
+  },
+  {
+   "id": "implementation",
+   "title": "Improving addiction treatment services",
+   "tags": "topic=treatment_services",
+   "question": "What does it take for an evidence-based service to be used in a real clinic?",
+   "paragraphs": [
+    "The lab's current work evaluates the benefit of a service for clients and, in the same study, the contextual factors that influence whether staff adopt it. A hybrid effectiveness-implementation trial tests a motivational interviewing session at intake as a way to increase client engagement in outpatient addiction treatment, and a companion project gathered feedback from all personnel in addiction treatment programs on how the intake process could change.",
+    "Other papers examine what improves in treatment beyond substance use itself, such as quality of life, and how mechanisms of behavior change identified in research can be carried through to implementation."
+   ],
+   "papers": [
+    {
+     "id": "hurlocker2023effectiveness",
+     "cite": "Hurlocker et al., 2023",
+     "title": "Effectiveness and feasibility of a motivational interviewing intake (MII) intervention for increasing client engagement in outpatient addiction treatment: An effectiveness-implementation hybrid design protocol",
+     "journal": "Addiction Science & Clinical Practice",
+     "note": ""
+    },
+    {
+     "id": "carlon2022mechanisms",
+     "cite": "Carlon, Hurlocker & Witkiewitz, 2022",
+     "title": "Mechanisms of quality-of-life improvement in treatment for alcohol use disorder",
+     "journal": "Journal of Consulting and Clinical Psychology",
+     "note": ""
+    },
+    {
+     "id": "maisto2024alcohol",
+     "cite": "Maisto et al., 2024",
+     "title": "From alcohol and other drug treatment mediator to mechanism to implementation: A systematic review and the cases of self-efficacy, social support, and craving",
+     "journal": "Alcohol, Clinical and Experimental Research",
+     "note": ""
+    }
+   ],
+   "more": [
+    "projects.html",
+    "Funded projects"
+   ]
+  },
+  {
+   "id": "measurement",
+   "title": "Screening and measurement",
+   "tags": "approach=psychometrics",
+   "question": "Are we measuring risk well enough to act on it?",
+   "paragraphs": [
+    "Good prevention depends on good measures. The lab has evaluated how well the AUDIT and its United States adaptation identify at-risk drinking and alcohol use disorder among college students, tested the structure of questionnaires on positive drinking consequences and on posttraumatic stress, evaluated a DSM-5 cross-cutting symptom measure in college students, and developed new scales where none existed."
+   ],
+   "papers": [
+    {
+     "id": "hurlocker2020screening",
+     "cite": "Hurlocker et al., 2020",
+     "title": "Screening for alcohol use disorders in college student drinkers with the AUDIT and the USAUDIT: A receiver operating characteristic curve analysis",
+     "journal": "American Journal of Drug and Alcohol Abuse",
+     "note": ""
+    },
+    {
+     "id": "bravo2018college",
+     "cite": "Bravo et al., 2018",
+     "title": "College student mental health: An evaluation of the DSM-5 Self-rated Level 1 Cross-Cutting Symptom Measure",
+     "journal": "Psychological Assessment",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "multisite",
+   "title": "Multisite studies of college student health",
+   "tags": "approach=multisite",
+   "question": "What do large, multi-campus samples show that one campus cannot?",
+   "paragraphs": [
+    "Dr. Hurlocker is a member of three multisite research teams: the Protective Strategies Study Team, the Stimulant Norms and Prevalence (SNAP) Study Team and the Harm Reduction Research Team. Their pooled samples support studies of alcohol and cannabis co-use, nonmedical use of prescription stimulants, perceived racial and ethnic discrimination and mental health, drinking games, and student mental health and substance use during the COVID-19 pandemic."
+   ],
+   "papers": [
+    {
+     "id": "hurlocker2023mental",
+     "cite": "Hurlocker et al., 2023",
+     "title": "Mental health risk profiles and related substance use during the coronavirus pandemic among college students who use substances",
+     "journal": "International Journal of Mental Health and Addiction",
+     "note": ""
+    },
+    {
+     "id": "looby2021young",
+     "cite": "Looby et al., 2021",
+     "title": "Young adult use, co-use, and simultaneous use of alcohol and marijuana: An examination of differences across use status on use context, use rates, and use consequences",
+     "journal": "Psychology of Addictive Behaviors",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}

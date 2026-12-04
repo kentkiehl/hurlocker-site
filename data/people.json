@@ -1,0 +1,206 @@
+[
+ {
+  "id": "margo-hurlocker",
+  "name": "Margo C. Hurlocker",
+  "role": "Principal Investigator",
+  "title": "Associate Professor, Department of Psychology, University of New Mexico",
+  "section": "Principal Investigator",
+  "current": true,
+  "img": null,
+  "bio": [
+   "Margo Hurlocker is a licensed clinical psychologist who studies substance use and the mental and physical health problems that travel with it. Her research asks who is at risk, which prevention strategies and treatments work, and what it takes to put those services into practice in clinics and communities.",
+   "She directs the Behavioral Health, Implementation, and Prevention (BHIP) Lab and co-directs the department's Anxiety Disorders Specialty Clinic. She received her Ph.D. in counseling psychology from the University of Southern Mississippi in 2017, completed her clinical internship with the Southeast Louisiana Veterans Health Care System, and was a postdoctoral fellow at UNM's Center on Alcohol, Substance use, And Addictions before joining the faculty in 2020."
+  ],
+  "education": [
+   [
+    "2009",
+    "B.A.",
+    "Psychology, University of North Carolina at Charlotte"
+   ],
+   [
+    "2011",
+    "M.S.",
+    "Experimental Psychology, Augusta State University"
+   ],
+   [
+    "2017",
+    "Ph.D.",
+    "Counseling Psychology, University of Southern Mississippi"
+   ]
+  ],
+  "links": [
+   {
+    "label": "Full biography",
+    "url": "about-margo.html"
+   },
+   {
+    "label": "BHIP Lab",
+    "url": "https://bhiplab.org/"
+   },
+   {
+    "label": "UNM Psychology",
+    "url": "https://psych.unm.edu/people/faculty/profile/margo-hurlocker.html"
+   },
+   {
+    "label": "ORCID",
+    "url": "https://orcid.org/0000-0002-8726-6412"
+   }
+  ]
+ },
+ {
+  "id": "david-forman",
+  "name": "David Forman",
+  "degree": null,
+  "role": "Doctoral advisee",
+  "section": "Doctoral Students",
+  "current": false,
+  "img": null,
+  "years": "to 2024",
+  "bio": [
+   "Dissertation defended in 2024: Motivational interviewing for problem and pathological gambling: A systematic review and meta-analysis."
+  ]
+ },
+ {
+  "id": "alexandra-hernandez-vallant",
+  "name": "Alexandra Hernandez-Vallant",
+  "degree": null,
+  "role": "Doctoral advisee",
+  "section": "Doctoral Students",
+  "current": false,
+  "img": null,
+  "years": "",
+  "bio": [
+   "Doctoral student in clinical psychology. Her National Institute on Drug Abuse fellowship project (2023 to 2024) concerns the impact of social determinants of health on engagement in medication treatment for opioid use disorder, using clinical vignettes."
+  ]
+ },
+ {
+  "id": "hannah-carlon",
+  "name": "Hannah Carlon",
+  "degree": null,
+  "role": "Doctoral advisee",
+  "section": "Doctoral Students",
+  "current": false,
+  "img": null,
+  "years": "",
+  "bio": [
+   "Doctoral student in clinical psychology. Master's thesis (2022): “Finding the positive” in recovery: Psychometric properties of a measure of human flourishing in an alcohol use disorder recovery sample."
+  ]
+ },
+ {
+  "id": "christina-gillezeau",
+  "name": "Christina Gillezeau",
+  "degree": null,
+  "role": "Doctoral advisee",
+  "section": "Doctoral Students",
+  "current": false,
+  "img": null,
+  "years": "",
+  "bio": [
+   "Doctoral student in clinical psychology, working on the HOPE trial of integrated treatment for chronic pain and opioid use disorder."
+  ]
+ },
+ {
+  "id": "melissa-hatch",
+  "name": "Melissa Hatch",
+  "degree": null,
+  "role": "Master's advisee",
+  "section": "Master's Theses Advised",
+  "current": false,
+  "img": null,
+  "years": "2023",
+  "bio": [
+   "Master's thesis (2023): Examining the relationship between anxiety, depression, opioid protective behavioral strategies and opioid use outcomes in a community sample."
+  ]
+ },
+ {
+  "id": "donia-hijaz",
+  "name": "Donia Hijaz",
+  "degree": null,
+  "role": "Master's advisee",
+  "section": "Master's Theses Advised",
+  "current": false,
+  "img": null,
+  "years": "2024",
+  "bio": [
+   "Master's thesis (2024): Substance use patterns among Muslim American young adults: A mixed methods design assessing risk and protective factors."
+  ]
+ },
+ {
+  "id": "reagan-mcclellan",
+  "name": "Reagan McClellan",
+  "degree": null,
+  "role": "Honors advisee",
+  "section": "Honors and Earlier Graduate Mentees",
+  "current": false,
+  "img": null,
+  "years": "2022-2024",
+  "bio": [
+   "Bachelor's honors thesis in psychology (2024): Ethnicity, morality, and attitudes toward alcohol treatment."
+  ]
+ },
+ {
+  "id": "anthony-osickey",
+  "name": "Anthony O’Sickey",
+  "degree": null,
+  "role": "Graduate mentee",
+  "section": "Honors and Earlier Graduate Mentees",
+  "current": false,
+  "img": null,
+  "years": "2018-2019",
+  "bio": [
+   "Graduate student mentored in the Motivational Interviewing Lab at UNM during Dr. Hurlocker's postdoctoral fellowship."
+  ]
+ },
+ {
+  "id": "danielle-cottonham",
+  "name": "Danielle Cottonham",
+  "degree": null,
+  "role": "Graduate mentee",
+  "section": "Honors and Earlier Graduate Mentees",
+  "current": false,
+  "img": null,
+  "years": "2013-2016",
+  "bio": [
+   "Graduate student mentored in the Behavior and Alcohol Research Lab, University of Southern Mississippi."
+  ]
+ },
+ {
+  "id": "robert-whitley",
+  "name": "Robert Whitley",
+  "degree": null,
+  "role": "Graduate mentee",
+  "section": "Honors and Earlier Graduate Mentees",
+  "current": false,
+  "img": null,
+  "years": "2014-2016",
+  "bio": [
+   "Graduate student mentored in the Behavior and Alcohol Research Lab, University of Southern Mississippi."
+  ]
+ },
+ {
+  "id": "mallory-carroll",
+  "name": "Mallory Carroll",
+  "degree": null,
+  "role": "Graduate mentee",
+  "section": "Honors and Earlier Graduate Mentees",
+  "current": false,
+  "img": null,
+  "years": "2015-2016",
+  "bio": [
+   "Graduate student mentored in the Behavior and Alcohol Research Lab, University of Southern Mississippi."
+  ]
+ },
+ {
+  "id": "mary-anne-messer",
+  "name": "Mary Anne Messer",
+  "degree": null,
+  "role": "Graduate mentee",
+  "section": "Honors and Earlier Graduate Mentees",
+  "current": false,
+  "img": null,
+  "years": "2013-2014",
+  "bio": [
+   "Graduate student mentored in the Behavior and Alcohol Research Lab, University of Southern Mississippi."
+  ]
+ }
+]

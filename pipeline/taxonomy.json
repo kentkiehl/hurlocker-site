@@ -1,0 +1,198 @@
+{
+ "taxonomy_version": "1.0.0",
+ "notes": "Controlled vocabulary for tagging Margo Hurlocker's publications (addiction psychology: substance use and co-occurring mental health, harm reduction, motivational interviewing, treatment and implementation). 'topic' and 'approach' are multi-valued; 'type' is single-valued. Chip colour = axis colour.",
+ "axes": [
+  {
+   "id": "topic",
+   "label": "Topic",
+   "multi": true,
+   "required": true,
+   "color": {
+    "hue": "violet",
+    "light": {
+     "bg": "#EDE9FE",
+     "fg": "#5B21B6"
+    },
+    "dark": {
+     "bg": "#2E1065",
+     "fg": "#C4B5FD"
+    }
+   },
+   "values": [
+    {
+     "id": "alcohol",
+     "label": "Alcohol",
+     "def": "Alcohol use, hazardous drinking, alcohol-related consequences, alcohol use disorder."
+    },
+    {
+     "id": "cannabis",
+     "label": "Cannabis",
+     "def": "Cannabis or marijuana use, co-use with alcohol, cannabis-related outcomes."
+    },
+    {
+     "id": "opioids_pain",
+     "label": "Opioids & chronic pain",
+     "def": "Opioid use and misuse, overdose prevention and naloxone, medications for opioid use disorder, chronic pain."
+    },
+    {
+     "id": "stimulants",
+     "label": "Prescription stimulants",
+     "def": "Nonmedical use of prescription stimulants and other stimulant use."
+    },
+    {
+     "id": "college_students",
+     "label": "College students & young adults",
+     "def": "College student or young adult samples, including multisite college studies."
+    },
+    {
+     "id": "anxiety",
+     "label": "Social anxiety & anxiety",
+     "def": "Social anxiety, fear of negative evaluation, subclinical or diagnosed anxiety."
+    },
+    {
+     "id": "depression_distress",
+     "label": "Depression & distress",
+     "def": "Depressive symptoms, psychological distress, suicidal ideation, general mental health."
+    },
+    {
+     "id": "ptsd_veterans",
+     "label": "PTSD & veterans",
+     "def": "Posttraumatic stress, military veterans and Veterans Health Administration settings."
+    },
+    {
+     "id": "pbs",
+     "label": "Protective behavioral strategies",
+     "def": "Strategies people use before, during, after or instead of substance use to reduce harm; harm reduction."
+    },
+    {
+     "id": "motives_context",
+     "label": "Motives, expectancies & context",
+     "def": "Drinking and use motives, expectancies, positive and negative consequences, drinking context, peer influence, coping."
+    },
+    {
+     "id": "mi",
+     "label": "Motivational interviewing",
+     "def": "Motivational interviewing: efficacy, mechanisms such as client change talk, training and fidelity assessment."
+    },
+    {
+     "id": "treatment_services",
+     "label": "Treatment, recovery & services",
+     "def": "Addiction treatment and recovery outcomes, quality of life, mechanisms of behavior change, how services are delivered."
+    },
+    {
+     "id": "equity",
+     "label": "Diversity & health equity",
+     "def": "Race, ethnicity, discrimination, gender and sexual-minority health, social determinants of health."
+    },
+    {
+     "id": "workforce_training",
+     "label": "Workforce & training",
+     "def": "Clinician training, professional education, burnout, leadership and the behavioral health workforce."
+    }
+   ]
+  },
+  {
+   "id": "approach",
+   "label": "Approach",
+   "multi": true,
+   "required": false,
+   "color": {
+    "hue": "teal",
+    "light": {
+     "bg": "#E3EBF3",
+     "fg": "#2F5A86"
+    },
+    "dark": {
+     "bg": "#1E2C3D",
+     "fg": "#A9C4E0"
+    }
+   },
+   "values": [
+    {
+     "id": "psychometrics",
+     "label": "Measurement & psychometrics",
+     "def": "Scale development, factor structure, measurement invariance, screening accuracy (ROC)."
+    },
+    {
+     "id": "person_centered",
+     "label": "Latent profiles & person-centered",
+     "def": "Latent profile or class analysis and other person-centered methods."
+    },
+    {
+     "id": "mediation",
+     "label": "Mediation & moderation",
+     "def": "Tests of mediating or moderating processes."
+    },
+    {
+     "id": "longitudinal",
+     "label": "Longitudinal & growth models",
+     "def": "Repeated measures, trajectories, growth models, change during treatment."
+    },
+    {
+     "id": "trial",
+     "label": "Clinical trials & interventions",
+     "def": "Randomized or hybrid trials, intervention tests, trial protocols."
+    },
+    {
+     "id": "implementation",
+     "label": "Implementation science",
+     "def": "Feasibility, adoption, context and strategies for putting evidence-based services into practice."
+    },
+    {
+     "id": "synthesis",
+     "label": "Systematic review",
+     "def": "Systematic reviews and other evidence syntheses."
+    },
+    {
+     "id": "multisite",
+     "label": "Multisite collaboration",
+     "def": "Large multisite samples collected by study teams (Protective Strategies, SNAP, Harm Reduction Research Team)."
+    },
+    {
+     "id": "survey",
+     "label": "Survey study",
+     "def": "Cross-sectional self-report survey not otherwise classified."
+    }
+   ]
+  },
+  {
+   "id": "type",
+   "label": "Article type",
+   "multi": false,
+   "required": true,
+   "color": {
+    "hue": "slate",
+    "light": {
+     "bg": "#E7EAEE",
+     "fg": "#3B4552"
+    },
+    "dark": {
+     "bg": "#232A35",
+     "fg": "#B8C0CC"
+    }
+   },
+   "values": [
+    {
+     "id": "empirical",
+     "label": "Empirical",
+     "def": "Original research report."
+    },
+    {
+     "id": "review",
+     "label": "Review",
+     "def": "Systematic or narrative review."
+    },
+    {
+     "id": "protocol",
+     "label": "Study protocol",
+     "def": "Published protocol for a trial in progress."
+    },
+    {
+     "id": "commentary",
+     "label": "Commentary",
+     "def": "Commentary, editorial or reply."
+    }
+   ]
+  }
+ ]
+}

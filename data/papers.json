@@ -68,7 +68,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "franklin2024impact",
@@ -146,7 +146,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "hernandezvallant2024social",
@@ -212,7 +212,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "hurlocker2024opioid",
@@ -275,7 +275,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "maisto2024alcohol",
@@ -360,65 +360,95 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
-  "id": "carlon2023mindfulness",
-  "title": "Is mindfulness associated with safer cannabis use? A latent profile analysis of dispositional mindfulness among college students who use cannabis",
+  "id": "hurlocker2023mental",
+  "title": "Mental health risk profiles and related substance use during the coronavirus pandemic among college students who use substances",
   "authors": [
-   "Carlon, H. A.",
-   "Earnest, J. D.",
-   "Hurlocker, M. C."
+   "Hurlocker, M. C.",
+   "Madson, M. B.",
+   "Lui, P.",
+   "Dvorak, R.",
+   "Ham, L. S.",
+   "Leffingwell, T.",
+   "Looby, A.",
+   "Meier, E.",
+   "Montes, K.",
+   "Napper, L. E.",
+   "Prince, M. A.",
+   "Skewes, M.",
+   "Zamboanga, B. L.",
+   "Harm Reduction Research Team"
   ],
   "authors_short": [
-   "Carlon HA",
-   "Earnest JD",
-   "Hurlocker MC"
+   "Hurlocker MC",
+   "Madson MB",
+   "Lui P",
+   "Dvorak R",
+   "Ham LS",
+   "Leffingwell T",
+   "Looby A",
+   "Meier E",
+   "Montes K",
+   "Napper LE",
+   "Prince MA",
+   "Skewes M",
+   "Zamboanga BL"
   ],
   "authors_truncated": false,
-  "trainee_authors": [
-   "Carlon, H. A.",
-   "Earnest, J. D."
-  ],
+  "trainee_authors": [],
   "year": 2023,
-  "date": "2023",
+  "date": "2022-04-19",
   "status": "published",
   "kind": "article",
-  "journal": "Mindfulness",
-  "journal_full": "Mindfulness",
-  "volume": "14",
-  "issue": "4",
-  "pages": "797-807",
-  "doi": "10.1007/s12671-023-02110-x",
-  "pmid": "37997576",
-  "pmcid": null,
+  "journal": "International Journal of Mental Health and Addiction",
+  "journal_full": "International Journal of Mental Health and Addiction",
+  "volume": "21",
+  "issue": null,
+  "pages": "3641-3658",
+  "doi": "10.1007/s11469-022-00813-1",
+  "pmid": "35465027",
+  "pmcid": "PMC9017727",
   "openalex_id": null,
-  "abstract": "",
-  "abstract_source": null,
-  "cited_by_count": 8,
-  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10664800/pdf/nihms-1943478.pdf",
+  "abstract": "College students have shown elevated mental distress during the coronavirus disease of 2019 (COVID-19). The extent and persistence of mental distress as COVID-19 restrictions have continued is unclear. This study used latent profile analysis to identify student mental health risk subgroups and to evaluate subgroups in relation with substance use. A four-profile solution was supported with a sample of 930 college students (69.6% female, 58.1% White) from 11 US-based institutions. Students were characterized by slight mental health symptoms, mild mental health symptoms, moderate-to-severe mental health symptoms with mild psychosis/substance use, and severe mental health symptoms. The severe profile comprised more ethnoracial or sexual minorities and students impacted from COVID-19. Whereas the severe profile had more alcohol-related consequences, the slight profile had fewer cannabis-related consequences. COVID-19 has exacerbated college student risks for psychiatric disorders. Students of diverse backgrounds and more impacted by COVID-19 show disproportionately more mental distress and related substance use.",
+  "abstract_source": "pubmed",
+  "cited_by_count": 23,
+  "oa_url": "https://link.springer.com/content/pdf/10.1007/s11469-022-00813-1.pdf",
   "landing_url": null,
-  "keywords": [],
+  "keywords": [
+   "Alcohol use",
+   "COVID-19",
+   "Cannabis use",
+   "DSM-5 level 1 measure",
+   "Emerging adults",
+   "Latent profile analysis",
+   "Multisite study"
+  ],
   "links": [
    {
     "type": "publisher",
     "label": "Publisher",
-    "url": "https://doi.org/10.1007/s12671-023-02110-x"
+    "url": "https://doi.org/10.1007/s11469-022-00813-1"
+   },
+   {
+    "type": "fulltext",
+    "label": "Free full text (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9017727/"
    }
   ],
   "has_pdf": false,
-  "citation": "Carlon HA, Earnest JD, Hurlocker MC. Is mindfulness associated with safer cannabis use? A latent profile analysis of dispositional mindfulness among college students who use cannabis. Mindfulness. 2023;14(4):797-807. doi:10.1007/s12671-023-02110-x",
-  "citation_original": "Carlon, H. A., Earnest, J. D., & Hurlocker, M. C. (2023). Is mindfulness associated with safer cannabis use? A latent profile analysis of dispositional mindfulness among college students who use cannabis. Mindfulness, 14(4), 797-807. https://doi.org/10.1007/s12671-023-02110-x",
+  "citation": "Hurlocker MC, Madson MB, Lui P, Dvorak R, Ham LS, Leffingwell T, Looby A, Meier E, Montes K, Napper LE, Prince MA, Skewes M, Zamboanga BL. Mental health risk profiles and related substance use during the coronavirus pandemic among college students who use substances. International Journal of Mental Health and Addiction. 2023;21:3641-3658. doi:10.1007/s11469-022-00813-1",
+  "citation_original": "Hurlocker, M. C., Madson, M. B., Lui, P., Dvorak, R., Ham, L. S., Leffingwell, T., Looby, A., Meier, E., Montes, K., Napper, L. E., Prince, M. A., Skewes, M., Zamboanga, B. L., & Harm Reduction Research Team. (2023). Mental health risk profiles and related substance use during the coronavirus pandemic among college students who use substances. International Journal of Mental Health and Addiction, 21, 3641-3658. https://doi.org/10.1007/s11469-022-00813-1",
   "commentaries": [],
   "tags": {
    "topic": [
-    "cannabis",
     "college_students",
-    "pbs",
-    "motives_context"
+    "depression_distress"
    ],
    "approach": [
-    "person_centered"
+    "person_centered",
+    "multisite"
    ],
    "type": [
     "empirical"
@@ -430,7 +460,92 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05",
+  "enriched": true
+ },
+ {
+  "id": "hatch2023greatest",
+  "title": "Who’s at greatest risk? Latent profiles of alcohol and cannabis use and related consequences among college students",
+  "authors": [
+   "Hatch, M. R.",
+   "Bravo, A. J.",
+   "Looby, A.",
+   "Hurlocker, M. C.",
+   "Stimulant Norms and Prevalence (SNAP) Study Team"
+  ],
+  "authors_short": [
+   "Hatch MR",
+   "Bravo AJ",
+   "Looby A",
+   "Hurlocker MC"
+  ],
+  "authors_truncated": false,
+  "trainee_authors": [
+   "Hatch, M. R."
+  ],
+  "year": 2023,
+  "date": "2022-10-30",
+  "status": "published",
+  "kind": "article",
+  "journal": "Addictive Behaviors",
+  "journal_full": "Addictive Behaviors",
+  "volume": "137",
+  "issue": null,
+  "pages": "107536",
+  "doi": "10.1016/j.addbeh.2022.107536",
+  "pmid": "36334313",
+  "pmcid": "PMC10259160",
+  "openalex_id": null,
+  "abstract": "BACKGROUND: There is significant heterogeneity in alcohol and cannabis use patterns among college students, with some engaging in use patterns that heighten their risk for adverse consequences. Person-centered approaches can help identify those subgroups of students with riskier use patterns. Latent Profile Analyses (LPA) were conducted to identify subgroups based on alcohol and cannabis use frequency and quantity, to explore demographic covariates and to examine mean differences across subgroups on alcohol- and cannabis-related consequences, simultaneous use, and other substance use. METHODS: Participants were 2,423 college students (Mage = 20.1; 72  % female) recruited from seven US universities who endorsed past-month alcohol and cannabis use and completed an online survey of substance use behaviors. RESULTS: A four-profile solution was the best fitting model. Profile 1 represented \"light, infrequent alcohol and cannabis use\" (73.8 %), Profile 2 represented \"heavy, infrequent alcohol and moderate, frequent cannabis use\" (15.9 %), Profile 3 represented \"moderate, frequent alcohol and cannabis use\" (5.6 %) and Profile 4 represented \"very heavy, frequent alcohol and heavy, frequent cannabis use\" (4.7 %). Students who identify as male, White non-Hispanic, and/or Greek-affiliated were more likely to be in the heavy alcohol use profiles. Profiles 3 and 4 represent high-risk profiles, with both having a higher likelihood of simultaneous use, Profile 3 endorsing more cannabis consequences, and Profile 4 endorsing more alcohol consequences. CONCLUSION: Results suggest that heavy alcohol or heavy co-use heightens risk for serious adverse consequences.",
+  "abstract_source": "pubmed",
+  "cited_by_count": 12,
+  "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0306460322003021",
+  "landing_url": null,
+  "keywords": [
+   "Alcohol",
+   "Cannabis",
+   "Co-use",
+   "College students",
+   "SAM use"
+  ],
+  "links": [
+   {
+    "type": "publisher",
+    "label": "Publisher",
+    "url": "https://doi.org/10.1016/j.addbeh.2022.107536"
+   },
+   {
+    "type": "fulltext",
+    "label": "Free full text (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10259160/"
+   }
+  ],
+  "has_pdf": false,
+  "citation": "Hatch MR, Bravo AJ, Looby A, Hurlocker MC. Who’s at greatest risk? Latent profiles of alcohol and cannabis use and related consequences among college students. Addictive Behaviors. 2023;137:107536. doi:10.1016/j.addbeh.2022.107536",
+  "citation_original": "Hatch, M. R., Bravo, A. J., Looby, A., Hurlocker, M. C., & Stimulant Norms & Prevalence (SNAP) Study Team (2023). Who’s at greatest risk? Latent profiles of alcohol and cannabis use and related consequences among college students. Addictive Behaviors, 137, 107536. https://doi.org/10.1016/j.addbeh.2022.107536",
+  "commentaries": [],
+  "tags": {
+   "topic": [
+    "alcohol",
+    "cannabis",
+    "college_students"
+   ],
+   "approach": [
+    "person_centered",
+    "multisite"
+   ],
+   "type": [
+    "empirical"
+   ]
+  },
+  "summary": "",
+  "key_finding": "",
+  "free_keywords": [],
+  "date_added": "",
+  "source": "cv-2024",
+  "tag_source": "rules",
+  "citations_refreshed": "2026-12-05",
+  "enriched": true
  },
  {
   "id": "ford2023there",
@@ -501,79 +616,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
- },
- {
-  "id": "hatch2023greatest",
-  "title": "Who’s at greatest risk? Latent profiles of alcohol and cannabis use and related consequences among college students",
-  "authors": [
-   "Hatch, M. R.",
-   "Bravo, A. J.",
-   "Looby, A.",
-   "Hurlocker, M. C.",
-   "Stimulant Norms and Prevalence (SNAP) Study Team"
-  ],
-  "authors_short": [
-   "Hatch MR",
-   "Bravo AJ",
-   "Looby A",
-   "Hurlocker MC"
-  ],
-  "authors_truncated": false,
-  "trainee_authors": [
-   "Hatch, M. R."
-  ],
-  "year": 2023,
-  "date": "2023",
-  "status": "published",
-  "kind": "article",
-  "journal": "Addictive Behaviors",
-  "journal_full": "Addictive Behaviors",
-  "volume": "137",
-  "issue": null,
-  "pages": "107536",
-  "doi": "10.1016/j.addbeh.2022.107536",
-  "pmid": "36334313",
-  "pmcid": null,
-  "openalex_id": null,
-  "abstract": "",
-  "abstract_source": null,
-  "cited_by_count": 12,
-  "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0306460322003021",
-  "landing_url": null,
-  "keywords": [],
-  "links": [
-   {
-    "type": "publisher",
-    "label": "Publisher",
-    "url": "https://doi.org/10.1016/j.addbeh.2022.107536"
-   }
-  ],
-  "has_pdf": false,
-  "citation": "Hatch MR, Bravo AJ, Looby A, Hurlocker MC. Who’s at greatest risk? Latent profiles of alcohol and cannabis use and related consequences among college students. Addictive Behaviors. 2023;137:107536. doi:10.1016/j.addbeh.2022.107536",
-  "citation_original": "Hatch, M. R., Bravo, A. J., Looby, A., Hurlocker, M. C., & Stimulant Norms & Prevalence (SNAP) Study Team (2023). Who’s at greatest risk? Latent profiles of alcohol and cannabis use and related consequences among college students. Addictive Behaviors, 137, 107536. https://doi.org/10.1016/j.addbeh.2022.107536",
-  "commentaries": [],
-  "tags": {
-   "topic": [
-    "alcohol",
-    "cannabis",
-    "college_students"
-   ],
-   "approach": [
-    "person_centered",
-    "multisite"
-   ],
-   "type": [
-    "empirical"
-   ]
-  },
-  "summary": "",
-  "key_finding": "",
-  "free_keywords": [],
-  "date_added": "",
-  "source": "cv-2024",
-  "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "hurlocker2023effectiveness",
@@ -649,94 +692,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
- },
- {
-  "id": "hurlocker2023mental",
-  "title": "Mental health risk profiles and related substance use during the coronavirus pandemic among college students who use substances",
-  "authors": [
-   "Hurlocker, M. C.",
-   "Madson, M. B.",
-   "Lui, P.",
-   "Dvorak, R.",
-   "Ham, L. S.",
-   "Leffingwell, T.",
-   "Looby, A.",
-   "Meier, E.",
-   "Montes, K.",
-   "Napper, L. E.",
-   "Prince, M. A.",
-   "Skewes, M.",
-   "Zamboanga, B. L.",
-   "Harm Reduction Research Team"
-  ],
-  "authors_short": [
-   "Hurlocker MC",
-   "Madson MB",
-   "Lui P",
-   "Dvorak R",
-   "Ham LS",
-   "Leffingwell T",
-   "Looby A",
-   "Meier E",
-   "Montes K",
-   "Napper LE",
-   "Prince MA",
-   "Skewes M",
-   "Zamboanga BL"
-  ],
-  "authors_truncated": false,
-  "trainee_authors": [],
-  "year": 2023,
-  "date": "2023",
-  "status": "published",
-  "kind": "article",
-  "journal": "International Journal of Mental Health and Addiction",
-  "journal_full": "International Journal of Mental Health and Addiction",
-  "volume": "21",
-  "issue": null,
-  "pages": "3641-3658",
-  "doi": "10.1007/s11469-022-00813-1",
-  "pmid": "35465027",
-  "pmcid": null,
-  "openalex_id": null,
-  "abstract": "",
-  "abstract_source": null,
-  "cited_by_count": 23,
-  "oa_url": "https://link.springer.com/content/pdf/10.1007/s11469-022-00813-1.pdf",
-  "landing_url": null,
-  "keywords": [],
-  "links": [
-   {
-    "type": "publisher",
-    "label": "Publisher",
-    "url": "https://doi.org/10.1007/s11469-022-00813-1"
-   }
-  ],
-  "has_pdf": false,
-  "citation": "Hurlocker MC, Madson MB, Lui P, Dvorak R, Ham LS, Leffingwell T, Looby A, Meier E, Montes K, Napper LE, Prince MA, Skewes M, Zamboanga BL. Mental health risk profiles and related substance use during the coronavirus pandemic among college students who use substances. International Journal of Mental Health and Addiction. 2023;21:3641-3658. doi:10.1007/s11469-022-00813-1",
-  "citation_original": "Hurlocker, M. C., Madson, M. B., Lui, P., Dvorak, R., Ham, L. S., Leffingwell, T., Looby, A., Meier, E., Montes, K., Napper, L. E., Prince, M. A., Skewes, M., Zamboanga, B. L., & Harm Reduction Research Team. (2023). Mental health risk profiles and related substance use during the coronavirus pandemic among college students who use substances. International Journal of Mental Health and Addiction, 21, 3641-3658. https://doi.org/10.1007/s11469-022-00813-1",
-  "commentaries": [],
-  "tags": {
-   "topic": [
-    "college_students",
-    "depression_distress"
-   ],
-   "approach": [
-    "person_centered",
-    "multisite"
-   ],
-   "type": [
-    "empirical"
-   ]
-  },
-  "summary": "",
-  "key_finding": "",
-  "free_keywords": [],
-  "date_added": "",
-  "source": "cv-2024",
-  "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "hurlocker2023study",
@@ -820,78 +776,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
- },
- {
-  "id": "hurlocker2023trajectories",
-  "title": "Trajectories of change in subclinical anxiety and alcohol use during treatment: A parallel process growth model",
-  "authors": [
-   "Hurlocker, M. C.",
-   "Carlon, H.",
-   "Pearson, M. R.",
-   "Hijaz, D."
-  ],
-  "authors_short": [
-   "Hurlocker MC",
-   "Carlon H",
-   "Pearson MR",
-   "Hijaz D"
-  ],
-  "authors_truncated": false,
-  "trainee_authors": [
-   "Carlon, H.",
-   "Hijaz, D."
-  ],
-  "year": 2023,
-  "date": "2023",
-  "status": "published",
-  "kind": "article",
-  "journal": "Drug and Alcohol Dependence",
-  "journal_full": "Drug and Alcohol Dependence",
-  "volume": "246",
-  "issue": "1",
-  "pages": "109838",
-  "doi": "10.1016/j.drugalcdep.2023.109838",
-  "pmid": "36989706",
-  "pmcid": null,
-  "openalex_id": null,
-  "abstract": "",
-  "abstract_source": null,
-  "cited_by_count": 7,
-  "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0376871623000765",
-  "landing_url": null,
-  "keywords": [],
-  "links": [
-   {
-    "type": "publisher",
-    "label": "Publisher",
-    "url": "https://doi.org/10.1016/j.drugalcdep.2023.109838"
-   }
-  ],
-  "has_pdf": false,
-  "citation": "Hurlocker MC, Carlon H, Pearson MR, Hijaz D. Trajectories of change in subclinical anxiety and alcohol use during treatment: A parallel process growth model. Drug and Alcohol Dependence. 2023;246(1):109838. doi:10.1016/j.drugalcdep.2023.109838",
-  "citation_original": "Hurlocker, M. C., Carlon, H., Pearson, M. R., & Hijaz, D. (2023). Trajectories of change in subclinical anxiety and alcohol use during treatment: A parallel process growth model. Drug and Alcohol Dependence, 246(1), 109838. https://doi.org/10.1016/j.drugalcdep.2023.109838",
-  "commentaries": [],
-  "tags": {
-   "topic": [
-    "alcohol",
-    "anxiety",
-    "treatment_services"
-   ],
-   "approach": [
-    "longitudinal"
-   ],
-   "type": [
-    "empirical"
-   ]
-  },
-  "summary": "",
-  "key_finding": "",
-  "free_keywords": [],
-  "date_added": "",
-  "source": "cv-2024",
-  "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "zamboanga2023pandemic",
@@ -927,13 +812,13 @@
   "issue": null,
   "pages": "107560",
   "doi": "10.1016/j.addbeh.2022.107560",
-  "pmid": null,
+  "pmid": "36516637",
   "pmcid": null,
   "openalex_id": null,
   "abstract": "",
   "abstract_source": null,
-  "cited_by_count": null,
-  "oa_url": null,
+  "cited_by_count": 4,
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9699705/pdf/",
   "landing_url": null,
   "keywords": [],
   "links": [
@@ -965,7 +850,253 @@
   "free_keywords": [],
   "date_added": "",
   "source": "cv-2024",
-  "tag_source": "rules"
+  "tag_source": "rules",
+  "citations_refreshed": "2026-12-05"
+ },
+ {
+  "id": "hurlocker2023trajectories",
+  "title": "Trajectories of change in subclinical anxiety and alcohol use during treatment: A parallel process growth model",
+  "authors": [
+   "Hurlocker, M. C.",
+   "Carlon, H.",
+   "Pearson, M. R.",
+   "Hijaz, D."
+  ],
+  "authors_short": [
+   "Hurlocker MC",
+   "Carlon H",
+   "Pearson MR",
+   "Hijaz D"
+  ],
+  "authors_truncated": false,
+  "trainee_authors": [
+   "Carlon, H.",
+   "Hijaz, D."
+  ],
+  "year": 2023,
+  "date": "2023-03-16",
+  "status": "published",
+  "kind": "article",
+  "journal": "Drug and Alcohol Dependence",
+  "journal_full": "Drug and Alcohol Dependence",
+  "volume": "246",
+  "issue": "1",
+  "pages": "109838",
+  "doi": "10.1016/j.drugalcdep.2023.109838",
+  "pmid": "36989706",
+  "pmcid": "PMC10121922",
+  "openalex_id": null,
+  "abstract": "BACKGROUND: Anxiety is implicated in the course and prognosis of alcohol use disorder (AUD); however, it is unclear how current AUD treatments affect the joint trajectories of anxiety and alcohol use. We used data from the Combined Pharmacotherapies and Behavioral Interventions for Alcohol Dependence (COMBINE) study to examine the longitudinal relationship between subclinical anxiety symptoms and alcohol use during and following AUD treatment in adults with AUD and no comorbid anxiety disorders. METHODS: Univariate and parallel process growth models using five waves of COMBINE study data were analyzed from 865 adults randomized to medication (n = 429) or medication plus psychotherapy (n = 436). Weekly drinking quantity and average weekly anxiety symptoms were measured at baseline, mid-treatment, end-of-treatment, and three follow-up periods. RESULTS: Significant positive associations of anxiety symptoms and drinking were found at mid-treatment and over time. Temporal associations revealed that higher mid-treatment anxiety predicted decreases in drinking over time. Baseline anxiety and drinking predicted mid-treatment anxiety and drinking. Only baseline anxiety predicted increases in drinking over time. Group differences revealed mid-treatment drinking predicted decreases in anxiety over time in the medication group. CONCLUSIONS: Findings demonstrate the influence of subclinical anxiety on alcohol use during and up to one year after AUD treatment. Baseline anxiety symptoms may influence drinking behavior over the course of treatment. Findings suggest that greater attention to negative affect in AUD treatment is warranted even for those individuals who do have a comorbid anxiety disorder.",
+  "abstract_source": "pubmed",
+  "cited_by_count": 7,
+  "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0376871623000765",
+  "landing_url": null,
+  "keywords": [
+   "Alcohol use disorder treatment",
+   "Anxiety symptoms",
+   "Behavioral intervention",
+   "Growth trajectories",
+   "Medication"
+  ],
+  "links": [
+   {
+    "type": "publisher",
+    "label": "Publisher",
+    "url": "https://doi.org/10.1016/j.drugalcdep.2023.109838"
+   },
+   {
+    "type": "fulltext",
+    "label": "Free full text (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10121922/"
+   }
+  ],
+  "has_pdf": false,
+  "citation": "Hurlocker MC, Carlon H, Pearson MR, Hijaz D. Trajectories of change in subclinical anxiety and alcohol use during treatment: A parallel process growth model. Drug and Alcohol Dependence. 2023;246(1):109838. doi:10.1016/j.drugalcdep.2023.109838",
+  "citation_original": "Hurlocker, M. C., Carlon, H., Pearson, M. R., & Hijaz, D. (2023). Trajectories of change in subclinical anxiety and alcohol use during treatment: A parallel process growth model. Drug and Alcohol Dependence, 246(1), 109838. https://doi.org/10.1016/j.drugalcdep.2023.109838",
+  "commentaries": [],
+  "tags": {
+   "topic": [
+    "alcohol",
+    "anxiety",
+    "treatment_services"
+   ],
+   "approach": [
+    "longitudinal"
+   ],
+   "type": [
+    "empirical"
+   ]
+  },
+  "summary": "",
+  "key_finding": "",
+  "free_keywords": [],
+  "date_added": "",
+  "source": "cv-2024",
+  "tag_source": "rules",
+  "citations_refreshed": "2026-12-05",
+  "enriched": true
+ },
+ {
+  "id": "carlon2023mindfulness",
+  "title": "Is mindfulness associated with safer cannabis use? A latent profile analysis of dispositional mindfulness among college students who use cannabis",
+  "authors": [
+   "Carlon, H. A.",
+   "Earnest, J. D.",
+   "Hurlocker, M. C."
+  ],
+  "authors_short": [
+   "Carlon HA",
+   "Earnest JD",
+   "Hurlocker MC"
+  ],
+  "authors_truncated": false,
+  "trainee_authors": [
+   "Carlon, H. A.",
+   "Earnest, J. D."
+  ],
+  "year": 2023,
+  "date": "2023-03-27",
+  "status": "published",
+  "kind": "article",
+  "journal": "Mindfulness",
+  "journal_full": "Mindfulness",
+  "volume": "14",
+  "issue": "4",
+  "pages": "797-807",
+  "doi": "10.1007/s12671-023-02110-x",
+  "pmid": "37997576",
+  "pmcid": "PMC10664800",
+  "openalex_id": null,
+  "abstract": "OBJECTIVES: Previous research cites mindfulness as a protective factor against risky substance use, but the specific association between dispositional mindfulness (DM) and cannabis use has been inconsistent. Despite known heterogeneity of DM facets across college students, much of the prior research in this area has relied on variable-centered approaches. Only a handful of prior studies within the cannabis literature have utilized person-centered approaches, and only one has specifically examined unique profiles of dispositional mindfulness in relation to patterns of use among college students. METHOD: The present study used latent profile analysis (LPA) to identify subtypes of DM and their relationships with cannabis use behaviors (i.e., hazardous use and consequences of use) in a sample of 683 U.S. college students who endorsed past-month cannabis use and participated in an online survey of substance use behaviors, hypothesizing that a three-profile model would be replicated. We also examined whether age and prior experience with mindfulness predicted DM profile membership (hypothesizing that these variables would differentially predict membership) and explored mean differences in alcohol use across profiles. RESULTS: LPA results revealed three discrete profiles of DM: non-judgmentally aware, judgmentally observing, and moderate traits. Participants in the non-judgmentally aware profile were less likely to have prior mindfulness experience than the other profiles, but age did not predict profile membership. Judgmentally observing had more hazardous cannabis use and consequences than the other profiles, and no mean differences emerged on alcohol use. CONCLUSIONS: These results build upon the only known study that investigated how DM relates to cannabis use. Further research is needed to elucidate this relationship, which can inform the application of mindfulness interventions for hazardous cannabis use in college students. PRE-REGISTRATION: This study was not pre-registered.",
+  "abstract_source": "pubmed",
+  "cited_by_count": 8,
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10664800/pdf/nihms-1943478.pdf",
+  "landing_url": null,
+  "keywords": [
+   "cannabis",
+   "college students",
+   "dispositional mindfulness",
+   "latent profile analysis"
+  ],
+  "links": [
+   {
+    "type": "publisher",
+    "label": "Publisher",
+    "url": "https://doi.org/10.1007/s12671-023-02110-x"
+   },
+   {
+    "type": "fulltext",
+    "label": "Free full text (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10664800/"
+   }
+  ],
+  "has_pdf": false,
+  "citation": "Carlon HA, Earnest JD, Hurlocker MC. Is mindfulness associated with safer cannabis use? A latent profile analysis of dispositional mindfulness among college students who use cannabis. Mindfulness. 2023;14(4):797-807. doi:10.1007/s12671-023-02110-x",
+  "citation_original": "Carlon, H. A., Earnest, J. D., & Hurlocker, M. C. (2023). Is mindfulness associated with safer cannabis use? A latent profile analysis of dispositional mindfulness among college students who use cannabis. Mindfulness, 14(4), 797-807. https://doi.org/10.1007/s12671-023-02110-x",
+  "commentaries": [],
+  "tags": {
+   "topic": [
+    "cannabis",
+    "college_students",
+    "pbs",
+    "motives_context"
+   ],
+   "approach": [
+    "person_centered"
+   ],
+   "type": [
+    "empirical"
+   ]
+  },
+  "summary": "",
+  "key_finding": "",
+  "free_keywords": [],
+  "date_added": "",
+  "source": "cv-2024",
+  "tag_source": "rules",
+  "citations_refreshed": "2026-12-05",
+  "enriched": true
+ },
+ {
+  "id": "herchenroeder2022delaying",
+  "title": "Delaying gratification’s role in the relationship between facets of mindfulness and substance use outcomes",
+  "authors": [
+   "Herchenroeder, L.",
+   "Norton, E. O.",
+   "Hetelekides, E. M.",
+   "Raeder, C. A.",
+   "Henson, J. M.",
+   "Bravo, A. J.",
+   "SNAP Study Team"
+  ],
+  "authors_short": [
+   "Herchenroeder L",
+   "Norton EO",
+   "Hetelekides EM",
+   "Raeder CA",
+   "Henson JM",
+   "Bravo AJ"
+  ],
+  "authors_truncated": false,
+  "trainee_authors": [],
+  "year": 2022,
+  "date": "2021-10-26",
+  "status": "published",
+  "kind": "article",
+  "journal": "Addictive Behaviors",
+  "journal_full": "Addictive Behaviors",
+  "volume": "125",
+  "issue": null,
+  "pages": "107163",
+  "doi": "10.1016/j.addbeh.2021.107163",
+  "pmid": "34775138",
+  "pmcid": null,
+  "openalex_id": null,
+  "abstract": "The present study examined whether five facets of mindfulness (acting with awareness, describing, observing, non-judging of inner experience, and non-reactivity to inner experience) relate to alcohol and cannabis outcomes (quantity of use and negative consequences) via delaying gratification. Participants were college students across seven universities who used alcohol (n = 1467) and/or cannabis (n = 647) in the last 30 days. For the alcohol analytic sample, the majority of students identified as being female (71.1%) and reported a mean age of 20.04 (Median = 19.00; SD = 3.47) years. For the cannabis analytic sample, the majority of students identified as being female (69.7%) and reported a mean age of 19.63 (Median = 19.00; SD = 2.85). Within our model, significant indirect effects were only found for two mindfulness facets. Specifically, the indirect effects from acting with awareness (alcohol indirect β = -0.026, SE = 0.006; cannabis indirect β = -0.019, SE = 0.008) and observing (alcohol indirect β = -0.017, SE = 0.005; cannabis indirect β = -0.015, SE = 0.007) to consequences via delaying gratification and quantity were significant for both the alcohol and cannabis models, such that acting with awareness and observing were associated with higher delaying gratification; which in turn was associated with lower quantity of use, which in turn was associated with fewer consequences for both the cannabis and alcohol models. Our findings suggest that delaying gratification is important to understanding the relationship between specific mindfulness facets (i.e., acting with awareness and observing) and alcohol and cannabis outcomes. Mindfulness interventions aimed at reducing substance use may benefit from targeting delaying gratification through increasing acting with awareness and observing.",
+  "abstract_source": "pubmed",
+  "cited_by_count": 16,
+  "oa_url": null,
+  "landing_url": null,
+  "keywords": [
+   "Alcohol",
+   "Cannabis",
+   "Delaying gratification",
+   "Mindfulness",
+   "Negative consequences"
+  ],
+  "links": [
+   {
+    "type": "publisher",
+    "label": "Publisher",
+    "url": "https://doi.org/10.1016/j.addbeh.2021.107163"
+   }
+  ],
+  "has_pdf": false,
+  "citation": "Herchenroeder L, Norton EO, Hetelekides EM, Raeder CA, Henson JM, Bravo AJ. Delaying gratification’s role in the relationship between facets of mindfulness and substance use outcomes. Addictive Behaviors. 2022;125:107163. doi:10.1016/j.addbeh.2021.107163",
+  "citation_original": "Herchenroeder, L., Norton, E. O., Hetelekides, E. M., Raeder, C. A., Henson, J. M., Bravo, A. J., & SNAP Study Team. (2022). Delaying gratification’s role in the relationship between facets of mindfulness and substance use outcomes. Addictive Behaviors, 125, 107163. https://doi.org/10.1016/j.addbeh.2021.107163",
+  "commentaries": [],
+  "tags": {
+   "topic": [
+    "motives_context",
+    "college_students"
+   ],
+   "approach": [
+    "multisite"
+   ],
+   "type": [
+    "empirical"
+   ]
+  },
+  "summary": "",
+  "key_finding": "",
+  "free_keywords": [],
+  "date_added": "",
+  "source": "cv-2024",
+  "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
+  "consortium": true,
+  "tag_source": "rules",
+  "citations_refreshed": "2026-12-05",
+  "enriched": true
  },
  {
   "id": "berry2022relations",
@@ -1035,7 +1166,7 @@
   "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
   "consortium": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "carlon2022mechanisms",
@@ -1102,7 +1233,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "carlon2022stimulant",
@@ -1170,7 +1301,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "earnest2022quality",
@@ -1239,81 +1370,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
- },
- {
-  "id": "herchenroeder2022delaying",
-  "title": "Delaying gratification’s role in the relationship between facets of mindfulness and substance use outcomes",
-  "authors": [
-   "Herchenroeder, L.",
-   "Norton, E. O.",
-   "Hetelekides, E. M.",
-   "Raeder, C. A.",
-   "Henson, J. M.",
-   "Bravo, A. J.",
-   "SNAP Study Team"
-  ],
-  "authors_short": [
-   "Herchenroeder L",
-   "Norton EO",
-   "Hetelekides EM",
-   "Raeder CA",
-   "Henson JM",
-   "Bravo AJ"
-  ],
-  "authors_truncated": false,
-  "trainee_authors": [],
-  "year": 2022,
-  "date": "2022",
-  "status": "published",
-  "kind": "article",
-  "journal": "Addictive Behaviors",
-  "journal_full": "Addictive Behaviors",
-  "volume": "125",
-  "issue": null,
-  "pages": "107163",
-  "doi": "10.1016/j.addbeh.2021.107163",
-  "pmid": "34775138",
-  "pmcid": null,
-  "openalex_id": null,
-  "abstract": "",
-  "abstract_source": null,
-  "cited_by_count": 16,
-  "oa_url": null,
-  "landing_url": null,
-  "keywords": [],
-  "links": [
-   {
-    "type": "publisher",
-    "label": "Publisher",
-    "url": "https://doi.org/10.1016/j.addbeh.2021.107163"
-   }
-  ],
-  "has_pdf": false,
-  "citation": "Herchenroeder L, Norton EO, Hetelekides EM, Raeder CA, Henson JM, Bravo AJ. Delaying gratification’s role in the relationship between facets of mindfulness and substance use outcomes. Addictive Behaviors. 2022;125:107163. doi:10.1016/j.addbeh.2021.107163",
-  "citation_original": "Herchenroeder, L., Norton, E. O., Hetelekides, E. M., Raeder, C. A., Henson, J. M., Bravo, A. J., & SNAP Study Team. (2022). Delaying gratification’s role in the relationship between facets of mindfulness and substance use outcomes. Addictive Behaviors, 125, 107163. https://doi.org/10.1016/j.addbeh.2021.107163",
-  "commentaries": [],
-  "tags": {
-   "topic": [
-    "motives_context",
-    "college_students"
-   ],
-   "approach": [
-    "multisite"
-   ],
-   "type": [
-    "empirical"
-   ]
-  },
-  "summary": "",
-  "key_finding": "",
-  "free_keywords": [],
-  "date_added": "",
-  "source": "cv-2024",
-  "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
-  "consortium": true,
-  "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "hetrick2022consequence",
@@ -1380,7 +1437,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "holt2022sources",
@@ -1449,7 +1506,7 @@
   "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
   "consortium": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "johnsonholm2022compounding",
@@ -1526,79 +1583,7 @@
   "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
   "consortium": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
- },
- {
-  "id": "jordan2022evaluating",
-  "title": "Evaluating the Protective Behavioral Strategies for Marijuana Scale (PBSM) Short-Form: Support for a two-factor structure and measurement invariance",
-  "authors": [
-   "Jordan, H.",
-   "Hoover, S. M.",
-   "Prince, M.",
-   "Madson, M. B.",
-   "Harm Reduction Research Team (HRRT)"
-  ],
-  "authors_short": [
-   "Jordan H",
-   "Hoover SM",
-   "Prince M",
-   "Madson MB"
-  ],
-  "authors_truncated": false,
-  "trainee_authors": [],
-  "year": 2022,
-  "date": "2022",
-  "status": "published",
-  "kind": "article",
-  "journal": "Drug and Alcohol Dependence",
-  "journal_full": "Drug and Alcohol Dependence",
-  "volume": "236",
-  "issue": null,
-  "pages": "109489",
-  "doi": "10.1016/j.drugalcdep.2022.109489",
-  "pmid": "35537318",
-  "pmcid": null,
-  "openalex_id": null,
-  "abstract": "",
-  "abstract_source": null,
-  "cited_by_count": 8,
-  "oa_url": null,
-  "landing_url": null,
-  "keywords": [],
-  "links": [
-   {
-    "type": "publisher",
-    "label": "Publisher",
-    "url": "https://doi.org/10.1016/j.drugalcdep.2022.109489"
-   }
-  ],
-  "has_pdf": false,
-  "citation": "Jordan H, Hoover SM, Prince M, Madson MB. Evaluating the Protective Behavioral Strategies for Marijuana Scale (PBSM) Short-Form: Support for a two-factor structure and measurement invariance. Drug and Alcohol Dependence. 2022;236:109489. doi:10.1016/j.drugalcdep.2022.109489",
-  "citation_original": "Jordan, H., Hoover, Prince, M., Madson, M. B., & Harm Reduction Research Team (HRRT). (2022). Evaluating the Protective Behavioral Strategies for Marijuana Scale (PBSM) Short-Form: Support for a two-factor structure and measurement invariance. Drug and Alcohol Dependence, 236, 109489. https://doi.org/10.1016/j.drugalcdep.2022.109489",
-  "commentaries": [],
-  "tags": {
-   "topic": [
-    "cannabis",
-    "pbs",
-    "college_students"
-   ],
-   "approach": [
-    "psychometrics",
-    "multisite"
-   ],
-   "type": [
-    "empirical"
-   ]
-  },
-  "summary": "",
-  "key_finding": "",
-  "free_keywords": [],
-  "date_added": "",
-  "source": "cv-2024",
-  "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
-  "consortium": true,
-  "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "livingston2022negative",
@@ -1671,7 +1656,7 @@
   "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
   "consortium": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "looby2022negative",
@@ -1742,7 +1727,7 @@
   "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
   "consortium": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "mcafee2022status",
@@ -1812,7 +1797,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "villarosahurlocker2022effects",
@@ -1884,7 +1869,85 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
+ },
+ {
+  "id": "jordan2022evaluating",
+  "title": "Evaluating the Protective Behavioral Strategies for Marijuana Scale (PBSM) Short-Form: Support for a two-factor structure and measurement invariance",
+  "authors": [
+   "Jordan, H.",
+   "Hoover, S. M.",
+   "Prince, M.",
+   "Madson, M. B.",
+   "Harm Reduction Research Team (HRRT)"
+  ],
+  "authors_short": [
+   "Jordan H",
+   "Hoover SM",
+   "Prince M",
+   "Madson MB"
+  ],
+  "authors_truncated": false,
+  "trainee_authors": [],
+  "year": 2022,
+  "date": "2022-05-04",
+  "status": "published",
+  "kind": "article",
+  "journal": "Drug and Alcohol Dependence",
+  "journal_full": "Drug and Alcohol Dependence",
+  "volume": "236",
+  "issue": null,
+  "pages": "109489",
+  "doi": "10.1016/j.drugalcdep.2022.109489",
+  "pmid": "35537318",
+  "pmcid": null,
+  "openalex_id": null,
+  "abstract": "BACKGROUND: The present study evaluated the two-factor structure of the Protective Behavioral Strategies for Marijuana Scale (PBSM-SF) Short-Form, a 13-item measure of harm reduction behaviors related to cannabis use. Additionally, the PBSM was evaluated for measurement invariance based on sex and state cannabis legalization status. METHOD: Participants were 1,048 college students (Mage = 19.00) reporting past 30-day cannabis use who primarily identified as White (75.5%) females (64.9%) recruited from 11 universities in 11 states representative of the United States. All participants provided demographic information and completed the PBSM-SF, Marijuana Use Grid assessing cannabis use frequency, Cannabis Use Disorder Identification Test-Revised assessing hazardous cannabis use, and Brief Marijuana Consequences Questionnaire evaluating negative consequences. RESULTS: The two-factor structure (i.e., Quantity and Context) of the PBSM-SF identified in Mian et al. (2021) was supported in the present study. Additionally, analyses demonstrated evidence of convergent and concurrent validity. Finally, the two-factor PBSM-SF demonstrated some degree of invariance by sex and state legalization status. CONCLUSIONS: This study provides additional support for a two-factor model of PBSM-SF (i.e., Quantity and Context) that functions similarly for men and women college students as well as for students from states without legalized cannabis use and states with legalized cannabis use.",
+  "abstract_source": "pubmed",
+  "cited_by_count": 8,
+  "oa_url": null,
+  "landing_url": null,
+  "keywords": [
+   "Cannabis use",
+   "College students",
+   "Confirmatory factor analysis",
+   "Protective behavioral strategies for cannabis"
+  ],
+  "links": [
+   {
+    "type": "publisher",
+    "label": "Publisher",
+    "url": "https://doi.org/10.1016/j.drugalcdep.2022.109489"
+   }
+  ],
+  "has_pdf": false,
+  "citation": "Jordan H, Hoover SM, Prince M, Madson MB. Evaluating the Protective Behavioral Strategies for Marijuana Scale (PBSM) Short-Form: Support for a two-factor structure and measurement invariance. Drug and Alcohol Dependence. 2022;236:109489. doi:10.1016/j.drugalcdep.2022.109489",
+  "citation_original": "Jordan, H., Hoover, Prince, M., Madson, M. B., & Harm Reduction Research Team (HRRT). (2022). Evaluating the Protective Behavioral Strategies for Marijuana Scale (PBSM) Short-Form: Support for a two-factor structure and measurement invariance. Drug and Alcohol Dependence, 236, 109489. https://doi.org/10.1016/j.drugalcdep.2022.109489",
+  "commentaries": [],
+  "tags": {
+   "topic": [
+    "cannabis",
+    "pbs",
+    "college_students"
+   ],
+   "approach": [
+    "psychometrics",
+    "multisite"
+   ],
+   "type": [
+    "empirical"
+   ]
+  },
+  "summary": "",
+  "key_finding": "",
+  "free_keywords": [],
+  "date_added": "",
+  "source": "cv-2024",
+  "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
+  "consortium": true,
+  "tag_source": "rules",
+  "citations_refreshed": "2026-12-05",
+  "enriched": true
  },
  {
   "id": "austin2021drinking",
@@ -1952,7 +2015,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "bravo2021perceived",
@@ -2025,7 +2088,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "hurlocker2021pure",
@@ -2090,7 +2153,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "looby2021young",
@@ -2164,7 +2227,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "preston2021fear",
@@ -2236,7 +2299,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "schepis2021alcohol",
@@ -2261,7 +2324,7 @@
   "authors_truncated": false,
   "trainee_authors": [],
   "year": 2021,
-  "date": "2021",
+  "date": "2021-07-22",
   "status": "published",
   "kind": "article",
   "journal": "Journal of Psychiatric Research",
@@ -2271,19 +2334,30 @@
   "pages": "73-79",
   "doi": "10.1016/j.jpsychires.2021.07.040",
   "pmid": "34325235",
-  "pmcid": null,
+  "pmcid": "PMC8417751",
   "openalex_id": null,
-  "abstract": "",
-  "abstract_source": null,
+  "abstract": "College students have experienced significant disruptions related to COVID-19, and limited international data suggest they may be at elevated risk for mental health symptom increases related to COVID. Given their potentially elevated risk, our aim was to evaluate differences from pre-college closures to post-closure in mental health symptoms, alcohol, and cannabis use. Participants (N = 4749) were from seven U.S. public universities/colleges. They were 70.1 % female and 48.5 % white, non-Hispanic/Latino, with 48.1 % in their first college/university year. 30-day retrospective assessments of alcohol and cannabis use, and past 2-week retrospective assessments of anxiety, depression, anger, and insomnia were captured at the time of the survey. We examined differences between those providing data pre- and post-university closure via linear and negative binomial regressions. Alcohol and cannabis use days were 13 % and 24 % higher, respectively, from pre-to post-university closure; also, prevalence of any 30-day alcohol use and alcohol use consequences were both higher in the post-closure sample (odds ratios = 1.34 and 1.31, respectively). In contrast, days of binge alcohol use were 4 % lower in the post-closing sample. Depressive symptoms and anger were both modestly higher in post-closing participants (d < 0.1), with no differences in anxiety symptoms or insomnia. The modest differences in substance use and mental health from pre-closure through two months post-college closure suggest unexpected resilience in a large and diverse sample of students. College health providers will need to identify those students experiencing the greatest increases in mental health symptoms and substance use, using innovative outreach and treatment.",
+  "abstract_source": "pubmed",
   "cited_by_count": 83,
   "oa_url": null,
   "landing_url": null,
-  "keywords": [],
+  "keywords": [
+   "Anxiety",
+   "COVID-19",
+   "College student",
+   "Depressive symptoms",
+   "Substance use"
+  ],
   "links": [
    {
     "type": "publisher",
     "label": "Publisher",
     "url": "https://doi.org/10.1016/j.jpsychires.2021.07.040"
+   },
+   {
+    "type": "fulltext",
+    "label": "Free full text (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8417751/"
    }
   ],
   "has_pdf": false,
@@ -2311,63 +2385,73 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05",
+  "enriched": true
  },
  {
-  "id": "hurlocker2020motivational",
-  "title": "Motivational interviewing quality assurance: A systematic review of assessment tools across research contexts",
+  "id": "villarosahurlocker2019latent",
+  "title": "A latent profile analysis of social anxiety and alcohol use among college students",
   "authors": [
-   "Hurlocker, M. C.",
-   "Madson, M. B.",
-   "Schumacher, J. A."
+   "Villarosa-Hurlocker, M. C.",
+   "Madson, M. B."
   ],
   "authors_short": [
    "Hurlocker MC",
-   "Madson MB",
-   "Schumacher JA"
+   "Madson MB"
   ],
   "authors_truncated": false,
   "trainee_authors": [],
   "year": 2020,
-  "date": "2020",
+  "date": "2019-12-30",
   "status": "published",
   "kind": "article",
-  "journal": "Clinical Psychology Review",
-  "journal_full": "Clinical Psychology Review",
-  "volume": "82",
+  "journal": "Addictive Behaviors",
+  "journal_full": "Addictive Behaviors",
+  "volume": "104",
   "issue": null,
-  "pages": "101909",
-  "doi": "10.1016/j.cpr.2020.101909",
-  "pmid": "32920371",
-  "pmcid": null,
+  "pages": "106284",
+  "doi": "10.1016/j.addbeh.2019.106284",
+  "pmid": "31927489",
+  "pmcid": "PMC7024034",
   "openalex_id": null,
-  "abstract": "",
-  "abstract_source": null,
-  "cited_by_count": 49,
+  "abstract": "BACKGROUND: The social, normative nature of alcohol use may make college students with social anxiety vulnerable to problematic alcohol use. Yet, social anxiety is typically unrelated to drinking quantity or frequency. One potential explanation is that researchers primarily use a variable-centered approach to examine alcohol use among students with social anxiety, which assumes population homogeneity. METHODS: The current study utilized a person-centered approach to identify distinct classes among 674 college students (69.6% female) based on social anxiety characteristics and alcohol use behaviors, and tested how these classes differed in their experience of adverse outcomes. RESULTS: Latent profile analysis resulted in six distinct classes of students - two classes with low levels of social anxiety and non-problematic drinking behaviors that differed based on frequency of alcohol use, three classes with moderate levels of social anxiety that differed based on quantity, frequency, and extent of problematic drinking behaviors, and one class with high levels of social anxiety and low, frequent problematic drinking behaviors. Two classes - moderate levels of social anxiety and heavy, problematic drinking behaviors or high levels of social anxiety and light, problematic drinking behaviors - appeared to have riskier profiles due to endorsing more social anxiety-specific beliefs about social impressions while drinking and more emotional distress. CONCLUSIONS: Current findings offer clarity surrounding the role of alcohol use in the association between social anxiety and problematic alcohol use. Although preliminary, findings demonstrate that comorbid social anxiety and alcohol use disorder symptoms appear to place students at greater risk for adverse outcomes.",
+  "abstract_source": "pubmed",
+  "cited_by_count": 51,
   "oa_url": null,
   "landing_url": null,
-  "keywords": [],
+  "keywords": [
+   "Alcohol use",
+   "College students",
+   "Person-centered analysis",
+   "Social anxiety"
+  ],
   "links": [
    {
     "type": "publisher",
     "label": "Publisher",
-    "url": "https://doi.org/10.1016/j.cpr.2020.101909"
+    "url": "https://doi.org/10.1016/j.addbeh.2019.106284"
+   },
+   {
+    "type": "fulltext",
+    "label": "Free full text (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7024034/"
    }
   ],
   "has_pdf": false,
-  "citation": "Hurlocker MC, Madson MB, Schumacher JA. Motivational interviewing quality assurance: A systematic review of assessment tools across research contexts. Clinical Psychology Review. 2020;82:101909. doi:10.1016/j.cpr.2020.101909",
-  "citation_original": "Hurlocker, M. C., Madson, M. B., & Schumacher, J. A. (2020). Motivational interviewing quality assurance: A systematic review of assessment tools across research contexts. Clinical Psychology Review, 82, 101909. https://doi.org/10.1016/j.cpr.2020.101909",
+  "citation": "Hurlocker MC, Madson MB. A latent profile analysis of social anxiety and alcohol use among college students. Addictive Behaviors. 2019;104:106284. doi:10.1016/j.addbeh.2019.106284",
+  "citation_original": "Villarosa-Hurlocker, M. C., & Madson, M. B. (2019). A latent profile analysis of social anxiety and alcohol use among college students. Addictive Behaviors, 104, 106284. https://doi.org/10.1016/j.addbeh.2019.106284",
   "commentaries": [],
   "tags": {
    "topic": [
-    "mi"
+    "alcohol",
+    "college_students",
+    "anxiety"
    ],
    "approach": [
-    "psychometrics",
-    "synthesis"
+    "person_centered"
    ],
    "type": [
-    "review"
+    "empirical"
    ]
   },
   "summary": "",
@@ -2376,7 +2460,8 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05",
+  "enriched": true
  },
  {
   "id": "hurlocker2020screening",
@@ -2449,59 +2534,151 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
-  "id": "villarosahurlocker2019latent",
-  "title": "A latent profile analysis of social anxiety and alcohol use among college students",
+  "id": "hurlocker2020motivational",
+  "title": "Motivational interviewing quality assurance: A systematic review of assessment tools across research contexts",
   "authors": [
-   "Villarosa-Hurlocker, M. C.",
-   "Madson, M. B."
+   "Hurlocker, M. C.",
+   "Madson, M. B.",
+   "Schumacher, J. A."
   ],
   "authors_short": [
    "Hurlocker MC",
-   "Madson MB"
+   "Madson MB",
+   "Schumacher JA"
   ],
   "authors_truncated": false,
   "trainee_authors": [],
   "year": 2020,
-  "date": "2020",
+  "date": "2020-09-06",
   "status": "published",
   "kind": "article",
-  "journal": "Addictive Behaviors",
-  "journal_full": "Addictive Behaviors",
-  "volume": "104",
+  "journal": "Clinical Psychology Review",
+  "journal_full": "Clinical Psychology Review",
+  "volume": "82",
   "issue": null,
-  "pages": "106284",
-  "doi": "10.1016/j.addbeh.2019.106284",
-  "pmid": "31927489",
-  "pmcid": null,
+  "pages": "101909",
+  "doi": "10.1016/j.cpr.2020.101909",
+  "pmid": "32920371",
+  "pmcid": "PMC7680367",
   "openalex_id": null,
-  "abstract": "",
-  "abstract_source": null,
-  "cited_by_count": 51,
+  "abstract": "The need for sustained skill development and quality assurance when executing behavioral interventions is best demonstrated in the empirical evolution of Motivational Interviewing (MI). As a brief behavioral intervention that identifies the therapeutic process as an active treatment ingredient, it is critical for researchers, trainers, and administrators to use psychometrically sound and theoretically congruent tools to evaluate provider skills and fidelity when executing MI. Yet, no prior work has evaluated the breadth of MI tools employed across research contexts. Therefore, this review identified MI fidelity and skill development tools across measurement, training and efficacy/effectiveness studies and evaluated their psychometric strength and fit with current MI theory. We identified 199 empirical studies that employed an MI fidelity/skill tool and we found 21 tools with varying degrees of empirical support and theoretical congruence. Specifically, we identified five observer-, two trainee- and one client-rated tool with strong empirical support, and nine observer- and two client-rated tools with preliminary empirical support. We detailed the empirical strength, including the extent to which tools were linked to trainee/client outcomes across research contexts and offer recommendations on which MI tools to use in training, efficacy, and effectiveness trials.",
+  "abstract_source": "pubmed",
+  "cited_by_count": 49,
   "oa_url": null,
   "landing_url": null,
-  "keywords": [],
+  "keywords": [
+   "Fidelity",
+   "Motivational interviewing",
+   "Provider skills",
+   "Research contexts"
+  ],
   "links": [
    {
     "type": "publisher",
     "label": "Publisher",
-    "url": "https://doi.org/10.1016/j.addbeh.2019.106284"
+    "url": "https://doi.org/10.1016/j.cpr.2020.101909"
+   },
+   {
+    "type": "fulltext",
+    "label": "Free full text (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7680367/"
    }
   ],
   "has_pdf": false,
-  "citation": "Hurlocker MC, Madson MB. A latent profile analysis of social anxiety and alcohol use among college students. Addictive Behaviors. 2019;104:106284. doi:10.1016/j.addbeh.2019.106284",
-  "citation_original": "Villarosa-Hurlocker, M. C., & Madson, M. B. (2019). A latent profile analysis of social anxiety and alcohol use among college students. Addictive Behaviors, 104, 106284. https://doi.org/10.1016/j.addbeh.2019.106284",
+  "citation": "Hurlocker MC, Madson MB, Schumacher JA. Motivational interviewing quality assurance: A systematic review of assessment tools across research contexts. Clinical Psychology Review. 2020;82:101909. doi:10.1016/j.cpr.2020.101909",
+  "citation_original": "Hurlocker, M. C., Madson, M. B., & Schumacher, J. A. (2020). Motivational interviewing quality assurance: A systematic review of assessment tools across research contexts. Clinical Psychology Review, 82, 101909. https://doi.org/10.1016/j.cpr.2020.101909",
   "commentaries": [],
   "tags": {
    "topic": [
-    "alcohol",
-    "college_students",
-    "anxiety"
+    "mi"
    ],
    "approach": [
-    "person_centered"
+    "psychometrics",
+    "synthesis"
+   ],
+   "type": [
+    "review"
+   ]
+  },
+  "summary": "",
+  "key_finding": "",
+  "free_keywords": [],
+  "date_added": "",
+  "source": "cv-2024",
+  "tag_source": "rules",
+  "citations_refreshed": "2026-12-05",
+  "enriched": true
+ },
+ {
+  "id": "villarosahurlocker2019examining",
+  "title": "Examining the influence of active ingredients of motivational interviewing on client change talk",
+  "authors": [
+   "Villarosa-Hurlocker, M. C.",
+   "O’Sickey, A. J.",
+   "Houck, J.",
+   "Moyers, T. B."
+  ],
+  "authors_short": [
+   "Hurlocker MC",
+   "O’Sickey AJ",
+   "Houck J",
+   "Moyers TB"
+  ],
+  "authors_truncated": false,
+  "trainee_authors": [
+   "O’Sickey, A. J."
+  ],
+  "year": 2019,
+  "date": "2018-10-03",
+  "status": "published",
+  "kind": "article",
+  "journal": "Journal of Substance Abuse Treatment",
+  "journal_full": "Journal of Substance Abuse Treatment",
+  "volume": "96",
+  "issue": null,
+  "pages": "39-45",
+  "doi": "10.1016/j.jsat.2018.10.001",
+  "pmid": "30466547",
+  "pmcid": "PMC6260935",
+  "openalex_id": null,
+  "abstract": "Motivational Interviewing (MI) is an evidenced-based intervention designed to help clients explore and resolve ambivalence around substance use. MI combines a humanistic tradition with behavioral components to facilitate client decisions concerning behavior change. As such, there is marked interest in the relationship between the two active ingredients of MI - the relational, or person-centered, components and the technical, or directional, behavioral components - on client in-session language. Yet, few studies have examined how these active ingredients operate in concert. Therefore, the current study evaluated the constellation of relational skills associated with client language, as well as the influence of technical skills on the relationship between provider relational skills and client change language. Specifically, we tested a latent construct of relational skill and its direct association with the proportion of client change talk. We then explored the mediating role of reflections of change and sustain talk (RefCT and RefST) on this relationship. The data for this secondary analysis are from Project ELICIT (N = 131), a randomized control trial evaluating the effects of MI training on client change language. We found support for a latent construct of relational skill (i.e., empathy, acceptance, collaboration, and autonomy/support). However, the relational skill construct did not predict client change language. There was support for an indirect effect, such that relational skills predicted RefCT and RefST, and RefCT and RefST predicted client change language. These results suggest that the synergistic implementation of the relational and technical components of MI is critical to facilitating a higher percentage of change talk.",
+  "abstract_source": "pubmed",
+  "cited_by_count": 82,
+  "oa_url": null,
+  "landing_url": null,
+  "keywords": [
+   "Active ingredients",
+   "Client language",
+   "Implementation",
+   "Motivational interviewing",
+   "Substance use"
+  ],
+  "links": [
+   {
+    "type": "publisher",
+    "label": "Publisher",
+    "url": "https://doi.org/10.1016/j.jsat.2018.10.001"
+   },
+   {
+    "type": "fulltext",
+    "label": "Free full text (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6260935/"
+   }
+  ],
+  "has_pdf": false,
+  "citation": "Hurlocker MC, O’Sickey AJ, Houck J, Moyers TB. Examining the influence of active ingredients of motivational interviewing on client change talk. Journal of Substance Abuse Treatment. 2019;96:39-45. doi:10.1016/j.jsat.2018.10.001",
+  "citation_original": "Villarosa-Hurlocker, M. C., O’Sickey, A. J., Houck, J., & Moyers, T. B. (2019). Examining the influence of active ingredients of motivational interviewing on client change talk. Journal of Substance Abuse Treatment, 96, 39-45. https://doi.org/10.1016/j.jsat.2018.10.001",
+  "commentaries": [],
+  "tags": {
+   "topic": [
+    "mi",
+    "treatment_services"
+   ],
+   "approach": [
+    "survey"
    ],
    "type": [
     "empirical"
@@ -2513,7 +2690,8 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05",
+  "enriched": true
  },
  {
   "id": "jordan2019evaluating",
@@ -2586,76 +2764,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
- },
- {
-  "id": "villarosahurlocker2019examining",
-  "title": "Examining the influence of active ingredients of motivational interviewing on client change talk",
-  "authors": [
-   "Villarosa-Hurlocker, M. C.",
-   "O’Sickey, A. J.",
-   "Houck, J.",
-   "Moyers, T. B."
-  ],
-  "authors_short": [
-   "Hurlocker MC",
-   "O’Sickey AJ",
-   "Houck J",
-   "Moyers TB"
-  ],
-  "authors_truncated": false,
-  "trainee_authors": [
-   "O’Sickey, A. J."
-  ],
-  "year": 2019,
-  "date": "2019",
-  "status": "published",
-  "kind": "article",
-  "journal": "Journal of Substance Abuse Treatment",
-  "journal_full": "Journal of Substance Abuse Treatment",
-  "volume": "96",
-  "issue": null,
-  "pages": "39-45",
-  "doi": "10.1016/j.jsat.2018.10.001",
-  "pmid": "30466547",
-  "pmcid": null,
-  "openalex_id": null,
-  "abstract": "",
-  "abstract_source": null,
-  "cited_by_count": 82,
-  "oa_url": null,
-  "landing_url": null,
-  "keywords": [],
-  "links": [
-   {
-    "type": "publisher",
-    "label": "Publisher",
-    "url": "https://doi.org/10.1016/j.jsat.2018.10.001"
-   }
-  ],
-  "has_pdf": false,
-  "citation": "Hurlocker MC, O’Sickey AJ, Houck J, Moyers TB. Examining the influence of active ingredients of motivational interviewing on client change talk. Journal of Substance Abuse Treatment. 2019;96:39-45. doi:10.1016/j.jsat.2018.10.001",
-  "citation_original": "Villarosa-Hurlocker, M. C., O’Sickey, A. J., Houck, J., & Moyers, T. B. (2019). Examining the influence of active ingredients of motivational interviewing on client change talk. Journal of Substance Abuse Treatment, 96, 39-45. https://doi.org/10.1016/j.jsat.2018.10.001",
-  "commentaries": [],
-  "tags": {
-   "topic": [
-    "mi",
-    "treatment_services"
-   ],
-   "approach": [
-    "survey"
-   ],
-   "type": [
-    "empirical"
-   ]
-  },
-  "summary": "",
-  "key_finding": "",
-  "free_keywords": [],
-  "date_added": "",
-  "source": "cv-2024",
-  "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "villarosahurlocker2019relationship",
@@ -2723,7 +2832,83 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
+ },
+ {
+  "id": "villarosahurlocker2018thinking",
+  "title": "Thinking while drinking: Fear of negative evaluation predicts drinking behaviors of students with social anxiety",
+  "authors": [
+   "Villarosa-Hurlocker, M. C.",
+   "Whitley, R.",
+   "Madson, M. B.",
+   "Capron, D. W."
+  ],
+  "authors_short": [
+   "Hurlocker MC",
+   "Whitley R",
+   "Madson MB",
+   "Capron DW"
+  ],
+  "authors_truncated": false,
+  "trainee_authors": [
+   "Whitley, R."
+  ],
+  "year": 2018,
+  "date": "2017-10-31",
+  "status": "published",
+  "kind": "article",
+  "journal": "Addictive Behaviors",
+  "journal_full": "Addictive Behaviors",
+  "volume": "78",
+  "issue": null,
+  "pages": "160-165",
+  "doi": "10.1016/j.addbeh.2017.10.021",
+  "pmid": "29175292",
+  "pmcid": null,
+  "openalex_id": null,
+  "abstract": "College students with social anxiety disorder experience more alcohol-related negative consequences, regardless of the amount of alcohol they consume. Social anxiety refers to psychological distress and physiological arousal in social situations due to an excessive fear of negative evaluation by others. The current study examined within-group differences in alcohol-related negative consequences of students who met or exceeded clinically-indicated social anxiety symptoms. In particular, we tested a sequential mediation model of the cognitive (i.e., fear of negative evaluation) and behavioral (protective behavioral strategies) mechanisms for the link between social anxiety disorder subtypes (i.e., interaction and performance-type) and alcohol-related negative consequences. Participants were 412 traditional-age college student drinkers who met or exceeded the clinically-indicated threshold for social anxiety disorder and completed measures of fear of negative evaluation, protective behavioral strategies (controlled consumption and serious harm reduction), and alcohol-related negative consequences. Fear of negative evaluation and serious harm reduction strategies sequentially accounted for the relationship between interaction social anxiety disorder and alcohol-related negative consequences, such that students with more severe interaction social anxiety symptoms reported more fear of negative evaluation, which was related to more serious harm reduction strategies, which predicted fewer alcohol-related negative consequences. Future directions and implications are discussed.",
+  "abstract_source": "pubmed",
+  "cited_by_count": 47,
+  "oa_url": null,
+  "landing_url": null,
+  "keywords": [
+   "Alcohol-related negative consequences",
+   "College students",
+   "Fear of negative evaluation",
+   "Social anxiety disorder"
+  ],
+  "links": [
+   {
+    "type": "publisher",
+    "label": "Publisher",
+    "url": "https://doi.org/10.1016/j.addbeh.2017.10.021"
+   }
+  ],
+  "has_pdf": false,
+  "citation": "Hurlocker MC, Whitley R, Madson MB, Capron DW. Thinking while drinking: Fear of negative evaluation predicts drinking behaviors of students with social anxiety. Addictive Behaviors. 2018;78:160-165. doi:10.1016/j.addbeh.2017.10.021",
+  "citation_original": "Villarosa-Hurlocker, M. C., Whitley, R., Madson, M. B., & Capron, D. W. (2018). Thinking while drinking: Fear of negative evaluation predicts drinking behaviors of students with social anxiety. Addictive Behaviors, 78, 160-165. https://doi.org/10.1016/j.addbeh.2017.10.021",
+  "commentaries": [],
+  "tags": {
+   "topic": [
+    "alcohol",
+    "college_students",
+    "anxiety"
+   ],
+   "approach": [
+    "survey"
+   ],
+   "type": [
+    "empirical"
+   ]
+  },
+  "summary": "",
+  "key_finding": "",
+  "free_keywords": [],
+  "date_added": "",
+  "source": "cv-2024",
+  "tag_source": "rules",
+  "citations_refreshed": "2026-12-05",
+  "enriched": true
  },
  {
   "id": "bravo2018college",
@@ -2790,7 +2975,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "franklin2018no",
@@ -2854,7 +3039,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "jordan2018protective",
@@ -2923,7 +3108,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "madson2018identifying",
@@ -2996,7 +3181,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "madson2018motivational",
@@ -3066,145 +3251,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
- },
- {
-  "id": "villarosahurlocker2018examining",
-  "title": "Examining the latent structure mechanisms of comorbid posttraumatic stress disorder and major depressive disorder",
-  "authors": [
-   "Villarosa-Hurlocker, M. C.",
-   "Vidaurri, D.",
-   "Cuccurullo, L.",
-   "Maieritsch, K.",
-   "Franklin, C. L."
-  ],
-  "authors_short": [
-   "Hurlocker MC",
-   "Vidaurri D",
-   "Cuccurullo L",
-   "Maieritsch K",
-   "Franklin CL"
-  ],
-  "authors_truncated": false,
-  "trainee_authors": [],
-  "year": 2018,
-  "date": "2018",
-  "status": "published",
-  "kind": "article",
-  "journal": "Journal of Affective Disorders",
-  "journal_full": "Journal of Affective Disorders",
-  "volume": "229",
-  "issue": null,
-  "pages": "477-482",
-  "doi": "10.1016/j.jad.2017.12.076",
-  "pmid": "29334642",
-  "pmcid": null,
-  "openalex_id": null,
-  "abstract": "",
-  "abstract_source": null,
-  "cited_by_count": 41,
-  "oa_url": null,
-  "landing_url": null,
-  "keywords": [],
-  "links": [
-   {
-    "type": "publisher",
-    "label": "Publisher",
-    "url": "https://doi.org/10.1016/j.jad.2017.12.076"
-   }
-  ],
-  "has_pdf": false,
-  "citation": "Hurlocker MC, Vidaurri D, Cuccurullo L, Maieritsch K, Franklin CL. Examining the latent structure mechanisms of comorbid posttraumatic stress disorder and major depressive disorder. Journal of Affective Disorders. 2018;229:477-482. doi:10.1016/j.jad.2017.12.076",
-  "citation_original": "Villarosa-Hurlocker, M. C., Vidaurri, D., Cuccurullo, L., Maieritsch, K., & Franklin, C. L. (2018). Examining the latent structure mechanisms of comorbid posttraumatic stress disorder and major depressive disorder. Journal of Affective Disorders, 229, 477-482. https://doi.org/10.1016/j.jad.2017.12.076",
-  "commentaries": [],
-  "tags": {
-   "topic": [
-    "depression_distress",
-    "ptsd_veterans",
-    "treatment_services"
-   ],
-   "approach": [
-    "person_centered"
-   ],
-   "type": [
-    "empirical"
-   ]
-  },
-  "summary": "",
-  "key_finding": "",
-  "free_keywords": [],
-  "date_added": "",
-  "source": "cv-2024",
-  "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
- },
- {
-  "id": "villarosahurlocker2018professional",
-  "title": "Professional burnout of psychiatrists in a Veterans Health Administration: Exploring the role of the organizational treatment",
-  "authors": [
-   "Villarosa-Hurlocker, M. C.",
-   "Cuccurullo, L. J.",
-   "Garcia, H.",
-   "Finley, E. P."
-  ],
-  "authors_short": [
-   "Hurlocker MC",
-   "Cuccurullo LJ",
-   "Garcia H",
-   "Finley EP"
-  ],
-  "authors_truncated": false,
-  "trainee_authors": [],
-  "year": 2018,
-  "date": "2018",
-  "status": "published",
-  "kind": "article",
-  "journal": "Administration and Policy in Mental Health and Mental Health Services Research",
-  "journal_full": "Administration and Policy in Mental Health and Mental Health Services Research",
-  "volume": "46",
-  "issue": null,
-  "pages": "1-9",
-  "doi": "10.1007/s10488-018-0879-5",
-  "pmid": "29948427",
-  "pmcid": null,
-  "openalex_id": null,
-  "abstract": "",
-  "abstract_source": null,
-  "cited_by_count": 9,
-  "oa_url": null,
-  "landing_url": null,
-  "keywords": [],
-  "links": [
-   {
-    "type": "publisher",
-    "label": "Publisher",
-    "url": "https://doi.org/10.1007/s10488-018-0879-5"
-   }
-  ],
-  "has_pdf": false,
-  "citation": "Hurlocker MC, Cuccurullo LJ, Garcia H, Finley EP. Professional burnout of psychiatrists in a Veterans Health Administration: Exploring the role of the organizational treatment. Administration and Policy in Mental Health and Mental Health Services Research. 2018;46:1-9. doi:10.1007/s10488-018-0879-5",
-  "citation_original": "Villarosa-Hurlocker, M. C., Cuccurullo, L. J., Garcia, H., & Finley, E. P. (2018). Professional burnout of psychiatrists in a Veterans Health Administration: Exploring the role of the organizational treatment. Administration and Policy in Mental Health and Mental Health Services Research, 46, 1-9. https://doi.org/10.1007/s10488-018-0879-5",
-  "commentaries": [],
-  "tags": {
-   "topic": [
-    "ptsd_veterans",
-    "treatment_services",
-    "workforce_training"
-   ],
-   "approach": [
-    "survey"
-   ],
-   "type": [
-    "empirical"
-   ]
-  },
-  "summary": "",
-  "key_finding": "",
-  "free_keywords": [],
-  "date_added": "",
-  "source": "cv-2024",
-  "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "villarosahurlocker2018social",
@@ -3275,62 +3322,141 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
-  "id": "villarosahurlocker2018thinking",
-  "title": "Thinking while drinking: Fear of negative evaluation predicts drinking behaviors of students with social anxiety",
+  "id": "villarosahurlocker2018examining",
+  "title": "Examining the latent structure mechanisms of comorbid posttraumatic stress disorder and major depressive disorder",
   "authors": [
    "Villarosa-Hurlocker, M. C.",
-   "Whitley, R.",
-   "Madson, M. B.",
-   "Capron, D. W."
+   "Vidaurri, D.",
+   "Cuccurullo, L.",
+   "Maieritsch, K.",
+   "Franklin, C. L."
   ],
   "authors_short": [
    "Hurlocker MC",
-   "Whitley R",
-   "Madson MB",
-   "Capron DW"
+   "Vidaurri D",
+   "Cuccurullo L",
+   "Maieritsch K",
+   "Franklin CL"
   ],
   "authors_truncated": false,
-  "trainee_authors": [
-   "Whitley, R."
-  ],
+  "trainee_authors": [],
   "year": 2018,
-  "date": "2018",
+  "date": "2018-01-08",
   "status": "published",
   "kind": "article",
-  "journal": "Addictive Behaviors",
-  "journal_full": "Addictive Behaviors",
-  "volume": "78",
+  "journal": "Journal of Affective Disorders",
+  "journal_full": "Journal of Affective Disorders",
+  "volume": "229",
   "issue": null,
-  "pages": "160-165",
-  "doi": "10.1016/j.addbeh.2017.10.021",
-  "pmid": "29175292",
+  "pages": "477-482",
+  "doi": "10.1016/j.jad.2017.12.076",
+  "pmid": "29334642",
   "pmcid": null,
   "openalex_id": null,
-  "abstract": "",
-  "abstract_source": null,
-  "cited_by_count": 47,
+  "abstract": "BACKGROUND: Posttraumatic stress disorder (PTSD) is a complex psychiatric illness that can be difficult to diagnose, due in part to its comorbidity with major depressive disorder (MDD). Given that researchers have found no difference in prevalence rates of PTSD and MDD after accounting for overlapping symptoms, the latent structures of PTSD and MDD may account for the high comorbidity. In particular, the PTSD Negative Alterations in Cognition and Mood (NACM) and Hyperarousal factors have been characterized as non-specific to PTSD. Therefore, we compared the factor structures of the Diagnostic and Statistical Manual of Mental Disorders, 5thedition (DSM-5) PTSD and MDD and examined the mediating role of the PTSD NACM and Hyperarousal factors on the relationship between MDD and PTSD symptom severity. METHODS: Participants included 598 trauma-exposed veterans (Mage = 48.39, 89% male) who completed symptom self-report measures of DSM-5 PTSD and MDD. RESULTS: Confirmatory factor analyses indicated an adequate-fitting four-factor DSM-5 PTSD model and two-factor MDD model. Compared to other PTSD factors, the PTSD NACM factor had the strongest relationship with the MDD Affective factor, and the PTSD NACM and Hyperarousal factors had the strongest association with the MDD Somatic factor. Further, the PTSD NACM factor explained the relationship between MDD factors and PTSD symptom severity. More Affective and Somatic depression was related to more NACM symptoms, which in turn were related to increased severity of PTSD. LIMITATIONS: Limitations include the reliance on self-report measures and the use of a treatment-seeking, trauma-exposed veteran sample which may not generalize to other populations. CONCLUSIONS: Implications concerning the shared somatic complaints and psychological distress in the comorbidity of PTSD and MDD are discussed.",
+  "abstract_source": "pubmed",
+  "cited_by_count": 41,
   "oa_url": null,
   "landing_url": null,
-  "keywords": [],
+  "keywords": [
+   "DSM-5",
+   "Major Depressive Disorder",
+   "Military Veterans",
+   "Posttraumatic Stress Disorder"
+  ],
   "links": [
    {
     "type": "publisher",
     "label": "Publisher",
-    "url": "https://doi.org/10.1016/j.addbeh.2017.10.021"
+    "url": "https://doi.org/10.1016/j.jad.2017.12.076"
    }
   ],
   "has_pdf": false,
-  "citation": "Hurlocker MC, Whitley R, Madson MB, Capron DW. Thinking while drinking: Fear of negative evaluation predicts drinking behaviors of students with social anxiety. Addictive Behaviors. 2018;78:160-165. doi:10.1016/j.addbeh.2017.10.021",
-  "citation_original": "Villarosa-Hurlocker, M. C., Whitley, R., Madson, M. B., & Capron, D. W. (2018). Thinking while drinking: Fear of negative evaluation predicts drinking behaviors of students with social anxiety. Addictive Behaviors, 78, 160-165. https://doi.org/10.1016/j.addbeh.2017.10.021",
+  "citation": "Hurlocker MC, Vidaurri D, Cuccurullo L, Maieritsch K, Franklin CL. Examining the latent structure mechanisms of comorbid posttraumatic stress disorder and major depressive disorder. Journal of Affective Disorders. 2018;229:477-482. doi:10.1016/j.jad.2017.12.076",
+  "citation_original": "Villarosa-Hurlocker, M. C., Vidaurri, D., Cuccurullo, L., Maieritsch, K., & Franklin, C. L. (2018). Examining the latent structure mechanisms of comorbid posttraumatic stress disorder and major depressive disorder. Journal of Affective Disorders, 229, 477-482. https://doi.org/10.1016/j.jad.2017.12.076",
   "commentaries": [],
   "tags": {
    "topic": [
-    "alcohol",
-    "college_students",
-    "anxiety"
+    "depression_distress",
+    "ptsd_veterans",
+    "treatment_services"
+   ],
+   "approach": [
+    "person_centered"
+   ],
+   "type": [
+    "empirical"
+   ]
+  },
+  "summary": "",
+  "key_finding": "",
+  "free_keywords": [],
+  "date_added": "",
+  "source": "cv-2024",
+  "tag_source": "rules",
+  "citations_refreshed": "2026-12-05",
+  "enriched": true
+ },
+ {
+  "id": "villarosahurlocker2018professional",
+  "title": "Professional burnout of psychiatrists in a Veterans Health Administration: Exploring the role of the organizational treatment",
+  "authors": [
+   "Villarosa-Hurlocker, M. C.",
+   "Cuccurullo, L. J.",
+   "Garcia, H.",
+   "Finley, E. P."
+  ],
+  "authors_short": [
+   "Hurlocker MC",
+   "Cuccurullo LJ",
+   "Garcia H",
+   "Finley EP"
+  ],
+  "authors_truncated": false,
+  "trainee_authors": [],
+  "year": 2018,
+  "date": "2019-01-01",
+  "status": "published",
+  "kind": "article",
+  "journal": "Administration and Policy in Mental Health and Mental Health Services Research",
+  "journal_full": "Administration and Policy in Mental Health and Mental Health Services Research",
+  "volume": "46",
+  "issue": null,
+  "pages": "1-9",
+  "doi": "10.1007/s10488-018-0879-5",
+  "pmid": "29948427",
+  "pmcid": null,
+  "openalex_id": null,
+  "abstract": "Psychiatrists in the Veterans Health Administration (VHA) are susceptible to professional burnout due to the unique needs of veterans combined with high organizational demands. The current study examined the mediating role of organizational factors in the direct relationship between providing primarily pharmacological intervention and professional burnout. Data from 125 VHA psychiatrists revealed that fair treatment by superiors and sufficient resources independently mediated the direct relationship that the percent of time devoted to pharmacological intervention had with emotional exhaustion and cynicism. Psychiatrists who feel unfairly treated and lack sufficient resources reported more professional burnout. Implications and future directions are discussed.",
+  "abstract_source": "pubmed",
+  "cited_by_count": 9,
+  "oa_url": null,
+  "landing_url": null,
+  "keywords": [
+   "Burnout",
+   "Organizational factors",
+   "Psychiatrists",
+   "Veterans Health Administration"
+  ],
+  "links": [
+   {
+    "type": "publisher",
+    "label": "Publisher",
+    "url": "https://doi.org/10.1007/s10488-018-0879-5"
+   }
+  ],
+  "has_pdf": false,
+  "citation": "Hurlocker MC, Cuccurullo LJ, Garcia H, Finley EP. Professional burnout of psychiatrists in a Veterans Health Administration: Exploring the role of the organizational treatment. Administration and Policy in Mental Health and Mental Health Services Research. 2018;46:1-9. doi:10.1007/s10488-018-0879-5",
+  "citation_original": "Villarosa-Hurlocker, M. C., Cuccurullo, L. J., Garcia, H., & Finley, E. P. (2018). Professional burnout of psychiatrists in a Veterans Health Administration: Exploring the role of the organizational treatment. Administration and Policy in Mental Health and Mental Health Services Research, 46, 1-9. https://doi.org/10.1007/s10488-018-0879-5",
+  "commentaries": [],
+  "tags": {
+   "topic": [
+    "ptsd_veterans",
+    "treatment_services",
+    "workforce_training"
    ],
    "approach": [
     "survey"
@@ -3345,7 +3471,8 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05",
+  "enriched": true
  },
  {
   "id": "pedersen2017use",
@@ -3406,7 +3533,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "villarosa2017depressive",
@@ -3478,7 +3605,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "villarosa2017examining",
@@ -3544,7 +3671,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "villarosahurlocker2017there",
@@ -3614,7 +3741,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "walton2017relationship",
@@ -3674,75 +3801,6 @@
    ],
    "approach": [
     "survey"
-   ],
-   "type": [
-    "empirical"
-   ]
-  },
-  "summary": "",
-  "key_finding": "",
-  "free_keywords": [],
-  "date_added": "",
-  "source": "cv-2024",
-  "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
- },
- {
-  "id": "madson2016evaluating",
-  "title": "Evaluating the validity of the Client Evaluation of Motivational Interviewing scale in a brief motivational intervention for college student drinkers",
-  "authors": [
-   "Madson, M. B.",
-   "Villarosa, M. C.",
-   "Schumacher, J. A.",
-   "Mohn, R. S."
-  ],
-  "authors_short": [
-   "Madson MB",
-   "Hurlocker MC",
-   "Schumacher JA",
-   "Mohn RS"
-  ],
-  "authors_truncated": false,
-  "trainee_authors": [],
-  "year": 2016,
-  "date": "2016",
-  "status": "published",
-  "kind": "article",
-  "journal": "Journal of Substance Abuse Treatment",
-  "journal_full": "Journal of Substance Abuse Treatment",
-  "volume": "65",
-  "issue": null,
-  "pages": "51-57",
-  "doi": "10.1016/j.jsat.2016.02.001",
-  "pmid": "26935329",
-  "pmcid": null,
-  "openalex_id": null,
-  "abstract": "",
-  "abstract_source": null,
-  "cited_by_count": 25,
-  "oa_url": null,
-  "landing_url": null,
-  "keywords": [],
-  "links": [
-   {
-    "type": "publisher",
-    "label": "Publisher",
-    "url": "https://doi.org/10.1016/j.jsat.2016.02.001"
-   }
-  ],
-  "has_pdf": false,
-  "citation": "Madson MB, Hurlocker MC, Schumacher JA, Mohn RS. Evaluating the validity of the Client Evaluation of Motivational Interviewing scale in a brief motivational intervention for college student drinkers. Journal of Substance Abuse Treatment. 2016;65:51-57. doi:10.1016/j.jsat.2016.02.001",
-  "citation_original": "Madson, M. B., Villarosa, M. C., Schumacher, J. A. & Mohn, R. S. (2016). Evaluating the validity of the Client Evaluation of Motivational Interviewing scale in a brief motivational intervention for college student drinkers. Journal of Substance Abuse Treatment, 65, 51-57. https://doi.org/10.1016/j.jsat.2016.02.001",
-  "commentaries": [],
-  "tags": {
-   "topic": [
-    "alcohol",
-    "college_students",
-    "mi",
-    "treatment_services"
-   ],
-   "approach": [
-    "psychometrics"
    ],
    "type": [
     "empirical"
@@ -3820,7 +3878,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "villarosa2016everyone",
@@ -3888,7 +3946,81 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
+ },
+ {
+  "id": "madson2016evaluating",
+  "title": "Evaluating the validity of the Client Evaluation of Motivational Interviewing scale in a brief motivational intervention for college student drinkers",
+  "authors": [
+   "Madson, M. B.",
+   "Villarosa, M. C.",
+   "Schumacher, J. A.",
+   "Mohn, R. S."
+  ],
+  "authors_short": [
+   "Madson MB",
+   "Hurlocker MC",
+   "Schumacher JA",
+   "Mohn RS"
+  ],
+  "authors_truncated": false,
+  "trainee_authors": [],
+  "year": 2016,
+  "date": "2016-02-10",
+  "status": "published",
+  "kind": "article",
+  "journal": "Journal of Substance Abuse Treatment",
+  "journal_full": "Journal of Substance Abuse Treatment",
+  "volume": "65",
+  "issue": null,
+  "pages": "51-57",
+  "doi": "10.1016/j.jsat.2016.02.001",
+  "pmid": "26935329",
+  "pmcid": null,
+  "openalex_id": null,
+  "abstract": "The Client Evaluation of Motivational Interviewing scale (CEMI) is a measure for assessing client perceptions of clinicians' use of motivational interviewing (MI). This study explored the factorial, convergent and predictive validity of the CEMI with a sample of 137 college students who completed a brief motivational intervention for alcohol harm reduction. A two factor structure was confirmed, supporting previous findings of relational and technical subscales. The CEMI technical subscale partially mediated an increase in readiness to change drinking, while the relational subscale did not. Higher scores on CEMI technical subscale predicted higher scores on the tasks, bond and goals subscales of the Working Alliance Inventory while higher scores on the CEMI relationship subscale predicted an increase in the goals subscale. Finally, the correlations between the CEMI subscales and observer-rated MI spirit score and MI adherent and non-adherent behavioral counts were in the expected directions but did not reach statistical significance. Further revision and evaluation of the CEMI is recommended. Clinical, training and research implications are provided.",
+  "abstract_source": "pubmed",
+  "cited_by_count": 25,
+  "oa_url": null,
+  "landing_url": null,
+  "keywords": [
+   "Client evaluation",
+   "Motivational interviewing",
+   "training"
+  ],
+  "links": [
+   {
+    "type": "publisher",
+    "label": "Publisher",
+    "url": "https://doi.org/10.1016/j.jsat.2016.02.001"
+   }
+  ],
+  "has_pdf": false,
+  "citation": "Madson MB, Hurlocker MC, Schumacher JA, Mohn RS. Evaluating the validity of the Client Evaluation of Motivational Interviewing scale in a brief motivational intervention for college student drinkers. Journal of Substance Abuse Treatment. 2016;65:51-57. doi:10.1016/j.jsat.2016.02.001",
+  "citation_original": "Madson, M. B., Villarosa, M. C., Schumacher, J. A. & Mohn, R. S. (2016). Evaluating the validity of the Client Evaluation of Motivational Interviewing scale in a brief motivational intervention for college student drinkers. Journal of Substance Abuse Treatment, 65, 51-57. https://doi.org/10.1016/j.jsat.2016.02.001",
+  "commentaries": [],
+  "tags": {
+   "topic": [
+    "alcohol",
+    "college_students",
+    "mi",
+    "treatment_services"
+   ],
+   "approach": [
+    "psychometrics"
+   ],
+   "type": [
+    "empirical"
+   ]
+  },
+  "summary": "",
+  "key_finding": "",
+  "free_keywords": [],
+  "date_added": "",
+  "source": "cv-2024",
+  "tag_source": "rules",
+  "citations_refreshed": "2026-12-05",
+  "enriched": true
  },
  {
   "id": "kison2015integration",
@@ -3953,7 +4085,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "madson2015drinking",
@@ -4023,7 +4155,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "villarosa2014social",
@@ -4094,7 +4226,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "villarosa2014social2",
@@ -4165,7 +4297,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "wilson2014attitudes",
@@ -4200,12 +4332,12 @@
   "issue": null,
   "pages": "204-211",
   "doi": "10.1089/lgbt.2013.0016",
-  "pmid": null,
+  "pmid": "26789713",
   "pmcid": null,
   "openalex_id": null,
-  "abstract": "",
+  "abstract": "PURPOSE: Health providers' personal and professional experiences may predict attitudes toward lesbian, gay, bisexual, and transgender (LGBT) individuals and can therefore serve as key targets for health professions training aimed at decreasing barriers to high-quality patient care. This study explored the relationship between professional, demographic, and training characteristics and health professions student attitudes toward LGBT patients. METHODS: Students from a health sciences university and applied mental health programs in Georgia (N=475) completed a survey that included a modified version of the Attitudes Toward LGBT Patients Scale (ATLPS). RESULTS: Profession, sexual orientation, current financial status, religion, religiosity, spirituality, and self-reported familiarity with various religious perspectives on sex were associated with ATLPS scores. However, religiosity and self-reported familiarity with various religious perspectives on sex were the only significant predictors of ATLPS scores when these variables were included in one general linear model. CONCLUSIONS: Health professions students with higher levels of religiosity and lower levels of self-reported familiarity with various religious perspectives on sex reported less positive attitudes toward LGBT individuals. Results suggest that personal factors may be important to address in interprofessional curriculum related to LGBT patient care. Self-report biases and other factors may limit the accuracy and generalizability of the findings.",
   "abstract_source": null,
-  "cited_by_count": null,
+  "cited_by_count": 79,
   "oa_url": null,
   "landing_url": null,
   "keywords": [],
@@ -4238,7 +4370,8 @@
   "free_keywords": [],
   "date_added": "",
   "source": "cv-2024",
-  "tag_source": "rules"
+  "tag_source": "rules",
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "madson2013alcohol",
@@ -4308,7 +4441,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-05"
  },
  {
   "id": "west2012it",

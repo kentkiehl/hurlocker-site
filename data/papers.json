@@ -68,7 +68,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "franklin2024impact",
@@ -146,7 +146,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "hernandezvallant2024social",
@@ -212,7 +212,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "hurlocker2024opioid",
@@ -275,7 +275,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "maisto2024alcohol",
@@ -360,7 +360,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "hurlocker2023mental",
@@ -460,7 +460,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05",
+  "citations_refreshed": "2026-12-06",
   "enriched": true
  },
  {
@@ -532,6 +532,93 @@
    ],
    "approach": [
     "person_centered",
+    "multisite"
+   ],
+   "type": [
+    "empirical"
+   ]
+  },
+  "summary": "",
+  "key_finding": "",
+  "free_keywords": [],
+  "date_added": "",
+  "source": "cv-2024",
+  "tag_source": "rules",
+  "citations_refreshed": "2026-12-06",
+  "enriched": true
+ },
+ {
+  "id": "zamboanga2023pandemic",
+  "title": "What pandemic? A multisite study of drinking motives and drinking games participation among college students during a pandemic (COVID-19) academic year",
+  "authors": [
+   "Zamboanga, B. L.",
+   "Blumenthal, H.",
+   "Ramaden, B.",
+   "Napper, L. E.",
+   "Hurlocker, M. C.",
+   "Ford, K.",
+   "Madson, M. B.",
+   "Harm Reduction Research Team"
+  ],
+  "authors_short": [
+   "Zamboanga BL",
+   "Blumenthal H",
+   "Ramaden B",
+   "Napper LE",
+   "Hurlocker MC",
+   "Ford K",
+   "Madson MB"
+  ],
+  "authors_truncated": false,
+  "trainee_authors": [],
+  "year": 2023,
+  "date": "2022-11-26",
+  "status": "published",
+  "kind": "article",
+  "journal": "Addictive Behaviors",
+  "journal_full": "Addictive Behaviors",
+  "volume": "138",
+  "issue": null,
+  "pages": "107560",
+  "doi": "10.1016/j.addbeh.2022.107560",
+  "pmid": "36516637",
+  "pmcid": "PMC9699705",
+  "openalex_id": null,
+  "abstract": "A drinking game (DG) is a widely practiced social activity that tends to encourage rapid alcohol consumption. While social restrictions during the pandemic (COVID-19) academic year were implemented as a health measure across many colleges/universities, the extent to which college student drinkers continued to play DGs in-person is not well understood. Because theory and research suggest that drinking motives are proximal correlates of drinking behaviors, we examined which drinking motives increased the likelihood of playing DGs in-person, and playing DGs in-person in a group of 10 + people during the 2020-21 pandemic academic year. College students (past-year drinkers) from 12 universities completed an online survey (N = 900; Mage = 19.42, Range = 18-25; SDage = 1.45, White = 73.1%, 69.2% female). Of the students surveyed, 590 students played DGs, with 460 students only playing DGs in-person. Of the students who played DGs in-person, 274 students reported that the maximum number of people they played DGs with in-person exceeded the CDC's recommended guidelines (10 + people). Accounting for demographics, general alcohol use, and perceived COVID-19 threat, social drinking motives were positively associated with an increased likelihood of playing DGs in-person; the inverse was found for coping motives. Drinking motives were not associated with the likelihood of playing DGs with 10 + people but greater alcohol use and lower perceived threat of COVID-19 were. Given that the pandemic did not deter many student drinkers from playing DGs in-person, further investment in targeted intervention and public health initiatives aimed at substance-free alternatives promoting engagement and enhancement of social activities may be needed.",
+  "abstract_source": "pubmed",
+  "cited_by_count": 4,
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9699705/pdf/",
+  "landing_url": null,
+  "keywords": [
+   "COVID-19",
+   "College students",
+   "Drinking games",
+   "Drinking motives",
+   "Risky drinking"
+  ],
+  "links": [
+   {
+    "type": "publisher",
+    "label": "Publisher",
+    "url": "https://doi.org/10.1016/j.addbeh.2022.107560"
+   },
+   {
+    "type": "fulltext",
+    "label": "Free full text (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9699705/"
+   }
+  ],
+  "has_pdf": false,
+  "citation": "Zamboanga BL, Blumenthal H, Ramaden B, Napper LE, Hurlocker MC, Ford K, Madson MB. What pandemic? A multisite study of drinking motives and drinking games participation among college students during a pandemic (COVID-19) academic year. Addictive Behaviors. 2023;138:107560. doi:10.1016/j.addbeh.2022.107560",
+  "citation_original": "Zamboanga, B. L., Blumenthal, H., Ramaden, B., Napper, L. E., Hurlocker, M. C., Ford, K., Madson, M. B., & Harm Reduction Research Team (2023). What pandemic? A multisite study of drinking motives and drinking games participation among college students during a pandemic (COVID-19) academic year. Addictive Behaviors, 138, 107560. https://doi.org/10.1016/j.addbeh.2022.107560",
+  "commentaries": [],
+  "tags": {
+   "topic": [
+    "alcohol",
+    "college_students",
+    "motives_context"
+   ],
+   "approach": [
     "multisite"
    ],
    "type": [
@@ -616,7 +703,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "hurlocker2023effectiveness",
@@ -692,7 +779,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "hurlocker2023study",
@@ -776,82 +863,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
- },
- {
-  "id": "zamboanga2023pandemic",
-  "title": "What pandemic? A multisite study of drinking motives and drinking games participation among college students during a pandemic (COVID-19) academic year",
-  "authors": [
-   "Zamboanga, B. L.",
-   "Blumenthal, H.",
-   "Ramaden, B.",
-   "Napper, L. E.",
-   "Hurlocker, M. C.",
-   "Ford, K.",
-   "Madson, M. B.",
-   "Harm Reduction Research Team"
-  ],
-  "authors_short": [
-   "Zamboanga BL",
-   "Blumenthal H",
-   "Ramaden B",
-   "Napper LE",
-   "Hurlocker MC",
-   "Ford K",
-   "Madson MB"
-  ],
-  "authors_truncated": false,
-  "trainee_authors": [],
-  "year": 2023,
-  "date": "2023",
-  "status": "published",
-  "kind": "article",
-  "journal": "Addictive Behaviors",
-  "journal_full": "Addictive Behaviors",
-  "volume": "138",
-  "issue": null,
-  "pages": "107560",
-  "doi": "10.1016/j.addbeh.2022.107560",
-  "pmid": "36516637",
-  "pmcid": null,
-  "openalex_id": null,
-  "abstract": "",
-  "abstract_source": null,
-  "cited_by_count": 4,
-  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9699705/pdf/",
-  "landing_url": null,
-  "keywords": [],
-  "links": [
-   {
-    "type": "publisher",
-    "label": "Publisher",
-    "url": "https://doi.org/10.1016/j.addbeh.2022.107560"
-   }
-  ],
-  "has_pdf": false,
-  "citation": "Zamboanga BL, Blumenthal H, Ramaden B, Napper LE, Hurlocker MC, Ford K, Madson MB. What pandemic? A multisite study of drinking motives and drinking games participation among college students during a pandemic (COVID-19) academic year. Addictive Behaviors. 2023;138:107560. doi:10.1016/j.addbeh.2022.107560",
-  "citation_original": "Zamboanga, B. L., Blumenthal, H., Ramaden, B., Napper, L. E., Hurlocker, M. C., Ford, K., Madson, M. B., & Harm Reduction Research Team (2023). What pandemic? A multisite study of drinking motives and drinking games participation among college students during a pandemic (COVID-19) academic year. Addictive Behaviors, 138, 107560. https://doi.org/10.1016/j.addbeh.2022.107560",
-  "commentaries": [],
-  "tags": {
-   "topic": [
-    "alcohol",
-    "college_students",
-    "motives_context"
-   ],
-   "approach": [
-    "multisite"
-   ],
-   "type": [
-    "empirical"
-   ]
-  },
-  "summary": "",
-  "key_finding": "",
-  "free_keywords": [],
-  "date_added": "",
-  "source": "cv-2024",
-  "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "hurlocker2023trajectories",
@@ -933,7 +945,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05",
+  "citations_refreshed": "2026-12-06",
   "enriched": true
  },
  {
@@ -1014,7 +1026,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05",
+  "citations_refreshed": "2026-12-06",
   "enriched": true
  },
  {
@@ -1095,7 +1107,7 @@
   "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
   "consortium": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05",
+  "citations_refreshed": "2026-12-06",
   "enriched": true
  },
  {
@@ -1166,7 +1178,7 @@
   "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
   "consortium": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "carlon2022mechanisms",
@@ -1200,7 +1212,7 @@
   "openalex_id": null,
   "abstract": "OBJECTIVE: For individuals in alcohol use disorder (AUD) treatment, many argue that holistic indicators such as quality of life (QoL) should be more consistently used in addition to drinking-related indicators. QoL increases from pre- to post-AUD treatment, but the mechanisms are unclear. The present study examined the roles of positive and negative affect in QoL change during AUD treatment and additionally explored the relationship between QoL change and medication adherence. METHOD: We examined the mediating roles of end-of-treatment positive affect (i.e., vigor) and negative affect (i.e., stress and tension) in the relationship between baseline (BL) and 26-week QoL among participants in the Combined Pharmacotherapies and Behavioral Interventions for Alcohol Dependence study randomized to medication management (MM; n = 468) or medication management plus combined behavioral intervention (MMCBI; n = 479) for AUD. We also explored whether changes in QoL were associated with medication adherence. RESULTS: Change in psychological health QoL was mediated by increased vigor (i.e., positive affect) and decreased stress, and change in environmental QoL was mediated by decreased stress. There were also differences by treatment group, with stress mediating changes in environmental QoL among participants in MM, and vigor mediating changes in psychological health QoL among participants in MMCBI. Medication adherence was not associated with greater QoL after controlling for posttreatment alcohol use. CONCLUSIONS: The present study identified potential mechanisms of QoL change in AUD treatment, thus contributing to the growing knowledge surrounding alternative indicators of treatment success for AUD treatment and recovery. Targeting affective states and stress during treatment may improve QoL and recovery outcomes for persons with AUD. (PsycInfo Database Record (c) 2022 APA, all rights reserved).",
   "abstract_source": null,
-  "cited_by_count": 20,
+  "cited_by_count": 21,
   "oa_url": null,
   "landing_url": null,
   "keywords": [],
@@ -1233,7 +1245,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "carlon2022stimulant",
@@ -1301,7 +1313,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "earnest2022quality",
@@ -1370,7 +1382,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "hetrick2022consequence",
@@ -1437,7 +1449,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "holt2022sources",
@@ -1506,7 +1518,7 @@
   "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
   "consortium": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "johnsonholm2022compounding",
@@ -1583,7 +1595,7 @@
   "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
   "consortium": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "livingston2022negative",
@@ -1656,7 +1668,7 @@
   "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
   "consortium": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "looby2022negative",
@@ -1727,7 +1739,7 @@
   "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
   "consortium": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "mcafee2022status",
@@ -1797,7 +1809,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "villarosahurlocker2022effects",
@@ -1869,7 +1881,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "jordan2022evaluating",
@@ -1946,7 +1958,7 @@
   "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
   "consortium": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05",
+  "citations_refreshed": "2026-12-06",
   "enriched": true
  },
  {
@@ -2015,7 +2027,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "bravo2021perceived",
@@ -2088,7 +2100,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "hurlocker2021pure",
@@ -2153,7 +2165,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "looby2021young",
@@ -2227,7 +2239,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "preston2021fear",
@@ -2299,7 +2311,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "schepis2021alcohol",
@@ -2385,7 +2397,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05",
+  "citations_refreshed": "2026-12-06",
   "enriched": true
  },
  {
@@ -2460,7 +2472,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05",
+  "citations_refreshed": "2026-12-06",
   "enriched": true
  },
  {
@@ -2534,7 +2546,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "hurlocker2020motivational",
@@ -2609,7 +2621,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05",
+  "citations_refreshed": "2026-12-06",
   "enriched": true
  },
  {
@@ -2690,7 +2702,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05",
+  "citations_refreshed": "2026-12-06",
   "enriched": true
  },
  {
@@ -2764,7 +2776,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "villarosahurlocker2019relationship",
@@ -2832,7 +2844,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "villarosahurlocker2018thinking",
@@ -2907,7 +2919,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05",
+  "citations_refreshed": "2026-12-06",
   "enriched": true
  },
  {
@@ -2975,7 +2987,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "franklin2018no",
@@ -3039,7 +3051,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "jordan2018protective",
@@ -3108,7 +3120,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "madson2018identifying",
@@ -3181,7 +3193,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "madson2018motivational",
@@ -3251,7 +3263,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "villarosahurlocker2018social",
@@ -3322,7 +3334,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "villarosahurlocker2018examining",
@@ -3397,7 +3409,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05",
+  "citations_refreshed": "2026-12-06",
   "enriched": true
  },
  {
@@ -3471,7 +3483,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05",
+  "citations_refreshed": "2026-12-06",
   "enriched": true
  },
  {
@@ -3533,7 +3545,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "villarosa2017depressive",
@@ -3605,7 +3617,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "villarosa2017examining",
@@ -3671,7 +3683,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "villarosahurlocker2017there",
@@ -3741,7 +3753,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "walton2017relationship",
@@ -3812,7 +3824,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "scully2016examining",
@@ -3878,7 +3890,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "villarosa2016everyone",
@@ -3946,7 +3958,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "madson2016evaluating",
@@ -4019,7 +4031,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05",
+  "citations_refreshed": "2026-12-06",
   "enriched": true
  },
  {
@@ -4085,7 +4097,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "madson2015drinking",
@@ -4155,7 +4167,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "villarosa2014social",
@@ -4226,7 +4238,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "villarosa2014social2",
@@ -4297,7 +4309,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "wilson2014attitudes",
@@ -4441,7 +4453,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-05"
+  "citations_refreshed": "2026-12-06"
  },
  {
   "id": "west2012it",
@@ -4515,6 +4527,6 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-04"
+  "citations_refreshed": "2026-12-06"
  }
 ]

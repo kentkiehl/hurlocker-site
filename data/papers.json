@@ -68,7 +68,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "franklin2024impact",
@@ -146,7 +146,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "hernandezvallant2024social",
@@ -212,7 +212,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "hurlocker2024opioid",
@@ -275,7 +275,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "maisto2024alcohol",
@@ -360,7 +360,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "hurlocker2023mental",
@@ -460,7 +460,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11",
+  "citations_refreshed": "2026-12-12",
   "enriched": true
  },
  {
@@ -544,7 +544,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11",
+  "citations_refreshed": "2026-12-12",
   "enriched": true
  },
  {
@@ -703,7 +703,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "hurlocker2023effectiveness",
@@ -779,7 +779,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "hurlocker2023study",
@@ -863,7 +863,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "hurlocker2023trajectories",
@@ -900,7 +900,7 @@
   "openalex_id": null,
   "abstract": "BACKGROUND: Anxiety is implicated in the course and prognosis of alcohol use disorder (AUD); however, it is unclear how current AUD treatments affect the joint trajectories of anxiety and alcohol use. We used data from the Combined Pharmacotherapies and Behavioral Interventions for Alcohol Dependence (COMBINE) study to examine the longitudinal relationship between subclinical anxiety symptoms and alcohol use during and following AUD treatment in adults with AUD and no comorbid anxiety disorders. METHODS: Univariate and parallel process growth models using five waves of COMBINE study data were analyzed from 865 adults randomized to medication (n = 429) or medication plus psychotherapy (n = 436). Weekly drinking quantity and average weekly anxiety symptoms were measured at baseline, mid-treatment, end-of-treatment, and three follow-up periods. RESULTS: Significant positive associations of anxiety symptoms and drinking were found at mid-treatment and over time. Temporal associations revealed that higher mid-treatment anxiety predicted decreases in drinking over time. Baseline anxiety and drinking predicted mid-treatment anxiety and drinking. Only baseline anxiety predicted increases in drinking over time. Group differences revealed mid-treatment drinking predicted decreases in anxiety over time in the medication group. CONCLUSIONS: Findings demonstrate the influence of subclinical anxiety on alcohol use during and up to one year after AUD treatment. Baseline anxiety symptoms may influence drinking behavior over the course of treatment. Findings suggest that greater attention to negative affect in AUD treatment is warranted even for those individuals who do have a comorbid anxiety disorder.",
   "abstract_source": "pubmed",
-  "cited_by_count": 7,
+  "cited_by_count": 6,
   "oa_url": "https://www.sciencedirect.com/science/article/am/pii/S0376871623000765",
   "landing_url": null,
   "keywords": [
@@ -945,7 +945,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11",
+  "citations_refreshed": "2026-12-12",
   "enriched": true
  },
  {
@@ -1026,7 +1026,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11",
+  "citations_refreshed": "2026-12-12",
   "enriched": true
  },
  {
@@ -1107,7 +1107,7 @@
   "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
   "consortium": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11",
+  "citations_refreshed": "2026-12-12",
   "enriched": true
  },
  {
@@ -1141,7 +1141,7 @@
   "openalex_id": null,
   "abstract": "Background Simultaneous alcohol and cannabis (i.e. marijuana; [SAM]) use is prevalent among college students. There is limited research on expectancy effects for SAM use, which are known correlates of use frequency and mediators of treatment outcomes. We examined the unique associations of both positive and negative alcohol and cannabis expectancies with frequency of SAM use among college students. Method Participants were 1012 college students (70.9% female, 51.8% white, Mage = 19.63) from seven US universities who reported past-month alcohol and cannabis use (77.2% of the sample reported SAM use). Students completed measures of past-month typical weekly alcohol and cannabis frequency and quantity, alcohol and cannabis expectancies, and SAM frequency through an online self-reported survey. Results A negative binomial regression revealed that higher-order positive, but not negative, alcohol and cannabis expectancies were significant predictors of SAM frequency above and beyond frequency of alcohol and cannabis use, biological sex, and whether the survey was completed pre- or post-COVID-19 campus closures. Specifically, higher frequency SAM use was associated with weaker positive alcohol and stronger positive cannabis expectancies. A second negative binomial regression including lower-order expectancies found that SAM frequency was associated with weaker social and cognitive and behavioral impairment alcohol expectancies and stronger sexual and social facilitation cannabis and liquid courage alcohol expectancies, specifically. Conclusions Results highlight the importance of comprehensively examining both higher- and lower-order alcohol and cannabis expectancies when examining SAM frequency, and provide avenues of targeted intervention to reduce SAM use among dual users.",
   "abstract_source": null,
-  "cited_by_count": 2,
+  "cited_by_count": 3,
   "oa_url": null,
   "landing_url": null,
   "keywords": [],
@@ -1178,7 +1178,7 @@
   "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
   "consortium": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "carlon2022mechanisms",
@@ -1245,7 +1245,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "carlon2022stimulant",
@@ -1313,7 +1313,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "earnest2022quality",
@@ -1382,7 +1382,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "hetrick2022consequence",
@@ -1449,7 +1449,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "holt2022sources",
@@ -1518,7 +1518,7 @@
   "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
   "consortium": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "johnsonholm2022compounding",
@@ -1595,7 +1595,7 @@
   "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
   "consortium": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "livingston2022negative",
@@ -1630,8 +1630,8 @@
   "openalex_id": null,
   "abstract": "Negative affect regulation models suggest that marijuana may be used to reduce negative affect. Extant research has provided support for these models, indicating that specific motives for marijuana use, particularly coping motives (i.e., using to alleviate negative affects), mediate relations between affective vulnerabilities and marijuana outcomes. However, sleep motives (i.e., using to promote sleep) have been neglected from such models, despite their theoretical relevance. The present study tested two multiple mediation models in a large sample of marijuana-using college students (N = 1,453) to evaluate the indirect effects of coping and sleep motives in paths from depressive and anxiety symptoms to marijuana outcomes (use, consequences, and cannabis use disorder [CUD] symptoms). Both coping and sleep motives mediated the effects of depressive/anxiety symptoms on each marijuana variable. Moreover, significant double mediated effects were found, such that higher affective symptoms were associated with greater motives; which were associated with more marijuana use; which was related to more negative consequences and CUD symptoms. The findings provide support for sleep motives as a relevant pathway between affective vulnerabilities and marijuana outcomes. Additional research is needed to evaluate the potential benefits of interventions targeting specific marijuana motives.",
   "abstract_source": null,
-  "cited_by_count": 17,
-  "oa_url": null,
+  "cited_by_count": 16,
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9512938/pdf/nihms-1791053.pdf",
   "landing_url": null,
   "keywords": [],
   "links": [
@@ -1668,7 +1668,7 @@
   "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
   "consortium": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "looby2022negative",
@@ -1739,7 +1739,7 @@
   "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
   "consortium": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "mcafee2022status",
@@ -1809,7 +1809,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "villarosahurlocker2022effects",
@@ -1881,7 +1881,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "jordan2022evaluating",
@@ -1958,7 +1958,7 @@
   "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
   "consortium": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11",
+  "citations_refreshed": "2026-12-12",
   "enriched": true
  },
  {
@@ -2027,7 +2027,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "bravo2021perceived",
@@ -2066,7 +2066,7 @@
   "openalex_id": null,
   "abstract": "Objective/Participants: In a large, diverse sample of college students (N = 2,230), this online study investigated racial/ethnic differences on type of discriminatory event experienced and perceived stress, and whether discrimination-related stress was associated with mental health symptoms. Methods: Prevalence of lifetime/past year discriminatory events was assessed and frequency of discrimination-related stress was compared across racial/ethnic groups. Correlations between discrimination-related stress and mental health symptoms were also examined. Results: All racial/ethnic groups reported experiencing all types of discriminatory events, though prevalence was lowest for White students. Racial/ethnic minority (i.e., Asian, Black, Latinx) students reported greater discrimination-related perceived stress compared to White, non-Hispanics. Across all racial/ethnic groups, discrimination-related stress was positively associated with negative mental health outcomes (e.g., anxiety/depressive symptoms). Conclusions: These results highlight the need to continue efforts to reduce discriminatory experiences of racial/ethnic minority students and to incorporate antiracism interventions in universities to mitigate the pervasive negative experiences of minority students.",
   "abstract_source": null,
-  "cited_by_count": 101,
+  "cited_by_count": 102,
   "oa_url": null,
   "landing_url": null,
   "keywords": [],
@@ -2100,7 +2100,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "hurlocker2021pure",
@@ -2165,7 +2165,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "looby2021young",
@@ -2239,7 +2239,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "preston2021fear",
@@ -2311,7 +2311,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "schepis2021alcohol",
@@ -2397,7 +2397,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11",
+  "citations_refreshed": "2026-12-12",
   "enriched": true
  },
  {
@@ -2472,7 +2472,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11",
+  "citations_refreshed": "2026-12-12",
   "enriched": true
  },
  {
@@ -2546,7 +2546,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "hurlocker2020motivational",
@@ -2621,7 +2621,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11",
+  "citations_refreshed": "2026-12-12",
   "enriched": true
  },
  {
@@ -2658,8 +2658,8 @@
   "openalex_id": null,
   "abstract": "Motivational Interviewing (MI) is an evidenced-based intervention designed to help clients explore and resolve ambivalence around substance use. MI combines a humanistic tradition with behavioral components to facilitate client decisions concerning behavior change. As such, there is marked interest in the relationship between the two active ingredients of MI - the relational, or person-centered, components and the technical, or directional, behavioral components - on client in-session language. Yet, few studies have examined how these active ingredients operate in concert. Therefore, the current study evaluated the constellation of relational skills associated with client language, as well as the influence of technical skills on the relationship between provider relational skills and client change language. Specifically, we tested a latent construct of relational skill and its direct association with the proportion of client change talk. We then explored the mediating role of reflections of change and sustain talk (RefCT and RefST) on this relationship. The data for this secondary analysis are from Project ELICIT (N = 131), a randomized control trial evaluating the effects of MI training on client change language. We found support for a latent construct of relational skill (i.e., empathy, acceptance, collaboration, and autonomy/support). However, the relational skill construct did not predict client change language. There was support for an indirect effect, such that relational skills predicted RefCT and RefST, and RefCT and RefST predicted client change language. These results suggest that the synergistic implementation of the relational and technical components of MI is critical to facilitating a higher percentage of change talk.",
   "abstract_source": "pubmed",
-  "cited_by_count": 81,
-  "oa_url": null,
+  "cited_by_count": 82,
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6260935/pdf/nihms-1510896.pdf",
   "landing_url": null,
   "keywords": [
    "Active ingredients",
@@ -2702,7 +2702,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11",
+  "citations_refreshed": "2026-12-12",
   "enriched": true
  },
  {
@@ -2776,7 +2776,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "villarosahurlocker2019relationship",
@@ -2810,7 +2810,7 @@
   "abstract": "BACKGROUND: College students with more social anxiety symptoms are particularly vulnerable to problematic alcohol and marijuana use given their susceptibility for elevated anxiety symptoms in social settings combined with the normative nature of substance use. Existing research has established substance use as coping motivated for these students when examining alcohol and marijuana use problems separately. The next step is to determine whether students with more social anxiety who use both substances do so for similar or different reasons. The current study tested a comprehensive (i.e., all variables in the same model) motivational model of alcohol/marijuana use in a sample of college students from 10 universities across the United States who endorsed both past-month alcohol and marijuana use. METHODS: College students were recruited through psychology department participant pools and completed an online survey assessing mental health symptoms, substance use motives, and substances use behaviors. Current sample comprised concurrent alcohol/marijuana users (n = 2,034), 29.6% of whom endorsed clinically indicated levels of social anxiety and nearly one-fourth exceeded the cutoff for hazardous drinking (23.2%) and hazardous marijuana use (21.9%). RESULTS: Across both substances, coping motives significantly mediated the positive relationship between social anxiety symptoms and substance use problems. Unique to alcohol, conformity motives mediated the association between social anxiety symptoms and alcohol-related problems. CONCLUSIONS: Taken together, students with more social anxiety who are focused on anxiety management may use either alcohol or marijuana; however, these students may experience more alcohol-related problems when drinking to fit in with peers.",
   "abstract_source": null,
   "cited_by_count": 60,
-  "oa_url": null,
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6443437/pdf/nihms-1008728.pdf",
   "landing_url": null,
   "keywords": [],
   "links": [
@@ -2844,7 +2844,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "villarosahurlocker2018thinking",
@@ -2919,7 +2919,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11",
+  "citations_refreshed": "2026-12-12",
   "enriched": true
  },
  {
@@ -2987,7 +2987,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "franklin2018no",
@@ -3019,7 +3019,7 @@
   "openalex_id": null,
   "abstract": "",
   "abstract_source": null,
-  "cited_by_count": 37,
+  "cited_by_count": 36,
   "oa_url": null,
   "landing_url": null,
   "keywords": [],
@@ -3051,7 +3051,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "jordan2018protective",
@@ -3120,7 +3120,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "madson2018identifying",
@@ -3193,7 +3193,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "madson2018motivational",
@@ -3263,7 +3263,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "villarosahurlocker2018social",
@@ -3334,7 +3334,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "villarosahurlocker2018examining",
@@ -3370,7 +3370,7 @@
   "openalex_id": null,
   "abstract": "BACKGROUND: Posttraumatic stress disorder (PTSD) is a complex psychiatric illness that can be difficult to diagnose, due in part to its comorbidity with major depressive disorder (MDD). Given that researchers have found no difference in prevalence rates of PTSD and MDD after accounting for overlapping symptoms, the latent structures of PTSD and MDD may account for the high comorbidity. In particular, the PTSD Negative Alterations in Cognition and Mood (NACM) and Hyperarousal factors have been characterized as non-specific to PTSD. Therefore, we compared the factor structures of the Diagnostic and Statistical Manual of Mental Disorders, 5thedition (DSM-5) PTSD and MDD and examined the mediating role of the PTSD NACM and Hyperarousal factors on the relationship between MDD and PTSD symptom severity. METHODS: Participants included 598 trauma-exposed veterans (Mage = 48.39, 89% male) who completed symptom self-report measures of DSM-5 PTSD and MDD. RESULTS: Confirmatory factor analyses indicated an adequate-fitting four-factor DSM-5 PTSD model and two-factor MDD model. Compared to other PTSD factors, the PTSD NACM factor had the strongest relationship with the MDD Affective factor, and the PTSD NACM and Hyperarousal factors had the strongest association with the MDD Somatic factor. Further, the PTSD NACM factor explained the relationship between MDD factors and PTSD symptom severity. More Affective and Somatic depression was related to more NACM symptoms, which in turn were related to increased severity of PTSD. LIMITATIONS: Limitations include the reliance on self-report measures and the use of a treatment-seeking, trauma-exposed veteran sample which may not generalize to other populations. CONCLUSIONS: Implications concerning the shared somatic complaints and psychological distress in the comorbidity of PTSD and MDD are discussed.",
   "abstract_source": "pubmed",
-  "cited_by_count": 41,
+  "cited_by_count": 42,
   "oa_url": null,
   "landing_url": null,
   "keywords": [
@@ -3409,7 +3409,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11",
+  "citations_refreshed": "2026-12-12",
   "enriched": true
  },
  {
@@ -3483,7 +3483,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11",
+  "citations_refreshed": "2026-12-12",
   "enriched": true
  },
  {
@@ -3545,7 +3545,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "villarosa2017depressive",
@@ -3617,7 +3617,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "villarosa2017examining",
@@ -3683,7 +3683,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "villarosahurlocker2017there",
@@ -3753,7 +3753,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "walton2017relationship",
@@ -3824,7 +3824,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-10"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "scully2016examining",
@@ -3890,7 +3890,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "villarosa2016everyone",
@@ -3958,7 +3958,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "madson2016evaluating",
@@ -4031,7 +4031,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11",
+  "citations_refreshed": "2026-12-12",
   "enriched": true
  },
  {
@@ -4097,7 +4097,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "madson2015drinking",
@@ -4167,7 +4167,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "villarosa2014social",
@@ -4238,7 +4238,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "villarosa2014social2",
@@ -4309,7 +4309,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "wilson2014attitudes",
@@ -4453,7 +4453,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-12"
  },
  {
   "id": "west2012it",
@@ -4527,6 +4527,6 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-10"
+  "citations_refreshed": "2026-12-12"
  }
 ]

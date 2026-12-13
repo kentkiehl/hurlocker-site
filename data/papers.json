@@ -68,7 +68,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "franklin2024impact",
@@ -146,7 +146,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "hernandezvallant2024social",
@@ -178,7 +178,7 @@
   "openalex_id": null,
   "abstract": "Disparities exist in the engagement and success of individuals seeking medications for opioid use disorder (MOUD) treatment. Existing work suggests that individual-level factors such as cognitive functioning influence MOUD treatment, less is known about the role of environmental factors beyond the individual such as social determinants of health (SDOH). The aim of this systematic review was to summarize the literature of neuropsychological assessment in the context of MOUD treatment using an SDOH framework. We included peer-reviewed articles based in the United States and published in the English language that evaluated neuropsychological assessment on MOUD treatment outcomes. Three electronic databases were searched from January 2022 to September 2023 without restricting the date of publication for article inclusion. We identified 34 empirical articles that met inclusion criteria, the majority being nonrandomized clinical trials. Few studies examined differences in neuropsychological performance over time or in response to an adjunct intervention. Findings comparing cognitive functioning across MOUD and comparisons groups were mixed, as were findings from the studies that examined changes in cognitive functioning over time. Factors represented from the SDOH framework included educational attainment, premorbid intellectual functioning, and employment status. Neuropsychological domains and type of assessments varied, as did inclusion/exclusion and demographic characteristics. Existing literature is mixed on whether neuropsychological deficits in individuals with OUD are amenable to treatment, particularly among populations disproportionally disadvantaged by SDOH. More research is needed on the SDOH and other contextual factors that influence cognitive factors and MOUD treatment engagement and success.",
   "abstract_source": null,
-  "cited_by_count": 3,
+  "cited_by_count": 4,
   "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11502508/pdf/nihms-1992919.pdf",
   "landing_url": null,
   "keywords": [],
@@ -212,7 +212,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "hurlocker2024opioid",
@@ -275,7 +275,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "maisto2024alcohol",
@@ -360,7 +360,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "hurlocker2023mental",
@@ -460,7 +460,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12",
+  "citations_refreshed": "2026-12-13",
   "enriched": true
  },
  {
@@ -544,7 +544,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12",
+  "citations_refreshed": "2026-12-13",
   "enriched": true
  },
  {
@@ -631,7 +631,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11",
+  "citations_refreshed": "2026-12-13",
   "enriched": true
  },
  {
@@ -703,7 +703,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "hurlocker2023effectiveness",
@@ -779,7 +779,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "hurlocker2023study",
@@ -863,7 +863,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "hurlocker2023trajectories",
@@ -945,7 +945,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12",
+  "citations_refreshed": "2026-12-13",
   "enriched": true
  },
  {
@@ -1026,7 +1026,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12",
+  "citations_refreshed": "2026-12-13",
   "enriched": true
  },
  {
@@ -1107,7 +1107,7 @@
   "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
   "consortium": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12",
+  "citations_refreshed": "2026-12-13",
   "enriched": true
  },
  {
@@ -1178,7 +1178,7 @@
   "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
   "consortium": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "carlon2022mechanisms",
@@ -1245,7 +1245,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "carlon2022stimulant",
@@ -1313,7 +1313,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "earnest2022quality",
@@ -1382,7 +1382,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "hetrick2022consequence",
@@ -1449,7 +1449,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "holt2022sources",
@@ -1518,7 +1518,7 @@
   "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
   "consortium": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "johnsonholm2022compounding",
@@ -1595,7 +1595,7 @@
   "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
   "consortium": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "livingston2022negative",
@@ -1668,7 +1668,7 @@
   "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
   "consortium": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "looby2022negative",
@@ -1739,7 +1739,7 @@
   "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
   "consortium": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "mcafee2022status",
@@ -1809,7 +1809,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "villarosahurlocker2022effects",
@@ -1881,7 +1881,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "jordan2022evaluating",
@@ -1958,7 +1958,7 @@
   "note": "Consortium paper: Margo Hurlocker is an author as a member of the named study team.",
   "consortium": true,
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12",
+  "citations_refreshed": "2026-12-13",
   "enriched": true
  },
  {
@@ -2027,7 +2027,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "bravo2021perceived",
@@ -2100,7 +2100,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "hurlocker2021pure",
@@ -2165,7 +2165,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "looby2021young",
@@ -2239,7 +2239,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "preston2021fear",
@@ -2277,7 +2277,7 @@
   "abstract": "Objective: Fear of negative evaluation (FNE) is a key trait of social anxiety and has been linked to isolation and low self-esteem. Impulsivity has been shown to amplify the risk of socially anxious individuals engaging in risky behaviors such as suicidal behaviors; yet little research has examined associations between FNE and suicidality or the relationship between FNE and impulsivity. Participants/Methods: This study tested whether FNE was associated with suicidal ideation in a sample of 1,816 college students from 10 universities. Analyses also examined whether impulsivity-like traits moderated the relationship between FNE and suicidal ideation. Results: Results showed that FNE was significantly associated with suicidal ideation and the positive association between FNE and suicidal ideation was strongest among individuals with higher negative urgency and lower perseverance. Conclusions: These findings highlight FNE as an important risk factor of suicidal ideation in college students and illuminates potential influence of impulsivity on this relationship.",
   "abstract_source": null,
   "cited_by_count": 38,
-  "oa_url": null,
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9007699/pdf/nihms-1758750.pdf",
   "landing_url": null,
   "keywords": [],
   "links": [
@@ -2311,7 +2311,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "schepis2021alcohol",
@@ -2397,7 +2397,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12",
+  "citations_refreshed": "2026-12-13",
   "enriched": true
  },
  {
@@ -2472,7 +2472,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12",
+  "citations_refreshed": "2026-12-13",
   "enriched": true
  },
  {
@@ -2546,7 +2546,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "hurlocker2020motivational",
@@ -2621,7 +2621,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12",
+  "citations_refreshed": "2026-12-13",
   "enriched": true
  },
  {
@@ -2702,7 +2702,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12",
+  "citations_refreshed": "2026-12-13",
   "enriched": true
  },
  {
@@ -2744,7 +2744,7 @@
   "abstract": "The 14-item Positive Drinking Consequences Questionnaire (PDCQ) was developed to assess experienced positive drinking consequences. The present study sought to advance the psychometric evaluation of the PDCQ via exploratory and confirmatory factor analyses, measurement invariance, criterion-related validity, and internal consistency. Participants were 1,088 traditional-age college students (81% female) who reported drinking in the past month. Exploratory factor analysis supported a four-factor model (i.e. Sociability, Tension Reduction, Liquid Courage, and Sexual Enhancement), and the confirmatory factor analysis indicated the four factors loaded on a higher-order factor (\"PDCQ\"). Invariance testing supported invariance for the PDCQ across gender. The PDCQ was positively associated with alcohol use and alcohol-related negative consequences, and negatively associated with protective behavioral strategies. Finally, the four factors of the PDCQ were discriminant from positive expectancies. Collectively, positive drinking consequences appear to be more nuanced than originally conceptualized. Evaluation of specific types of positive drinking consequences may assist in more precise prevention and intervention efforts in the future.",
   "abstract_source": null,
   "cited_by_count": 8,
-  "oa_url": null,
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7518292/pdf/nihms-1529854.pdf",
   "landing_url": null,
   "keywords": [],
   "links": [
@@ -2776,7 +2776,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "villarosahurlocker2019relationship",
@@ -2844,7 +2844,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "villarosahurlocker2018thinking",
@@ -2919,7 +2919,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12",
+  "citations_refreshed": "2026-12-13",
   "enriched": true
  },
  {
@@ -2987,7 +2987,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "franklin2018no",
@@ -3051,7 +3051,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "jordan2018protective",
@@ -3086,7 +3086,7 @@
   "abstract": "There is increasing evidence that mental health problems may attenuate the relationship between protective behavioral strategies (PBS) and alcohol outcomes. However, psychological distress may also affect these relationships. Further, it appears that different types of PBS have differential relationships with alcohol outcomes. The current study examined the degree to which psychological distress moderated the associations PBS subtypes had with hazardous drinking and alcohol-related negative consequences. Participants were 632 traditional-age undergraduate students ( M = 20.04, standard deviation = 1.48) who had consumed alcohol within the past 30 days and completed online self-report measures designed to assess PBS use, level of psychological distress, hazardous drinking patterns, and alcohol-related negative consequences. Serious harm reduction PBS were associated with less hazardous drinking and less alcohol-related negative consequences, and these associations were strengthened for those experiencing greater psychological distress. Controlled consumption PBS were associated with less hazardous drinking, but this association was not moderated by psychological distress. These findings highlight the potential benefit of teaching serious harm reduction PBS to college students experiencing elevated levels of psychological distress.",
   "abstract_source": null,
   "cited_by_count": 22,
-  "oa_url": null,
+  "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6431569/pdf/nihms-1016714.pdf",
   "landing_url": null,
   "keywords": [],
   "links": [
@@ -3120,7 +3120,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "madson2018identifying",
@@ -3193,7 +3193,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "madson2018motivational",
@@ -3263,7 +3263,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "villarosahurlocker2018social",
@@ -3334,7 +3334,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "villarosahurlocker2018examining",
@@ -3409,7 +3409,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12",
+  "citations_refreshed": "2026-12-13",
   "enriched": true
  },
  {
@@ -3483,7 +3483,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12",
+  "citations_refreshed": "2026-12-13",
   "enriched": true
  },
  {
@@ -3545,7 +3545,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "villarosa2017depressive",
@@ -3617,7 +3617,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "villarosa2017examining",
@@ -3683,7 +3683,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "villarosahurlocker2017there",
@@ -3753,7 +3753,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "walton2017relationship",
@@ -3890,7 +3890,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "villarosa2016everyone",
@@ -3958,7 +3958,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "madson2016evaluating",
@@ -4031,7 +4031,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12",
+  "citations_refreshed": "2026-12-13",
   "enriched": true
  },
  {
@@ -4097,7 +4097,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "madson2015drinking",
@@ -4167,7 +4167,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "villarosa2014social",
@@ -4238,7 +4238,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "villarosa2014social2",
@@ -4309,7 +4309,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "wilson2014attitudes",
@@ -4383,7 +4383,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-11"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "madson2013alcohol",
@@ -4453,7 +4453,7 @@
   "date_added": "",
   "source": "cv-2024",
   "tag_source": "rules",
-  "citations_refreshed": "2026-12-12"
+  "citations_refreshed": "2026-12-13"
  },
  {
   "id": "west2012it",
